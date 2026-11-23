@@ -259,6 +259,19 @@ def render_members(site) -> str:
         # narrow column with two empty ones beside it.
         cls = "grid members single" if len(people) == 1 else "grid members"
         out.append(section(group.get("name", ""), f'<div class="{cls}">{cards}</div>'))
+    honors = data.get("honors", [])
+    if honors:
+        rows = "".join(
+            f'<li><time>{e(h.get("year"))}</time><p>{rich(h.get("text"))}</p></li>'
+            for h in honors
+        )
+        out.append(
+            section(
+                data.get("honors_title", "Honors and awards"),
+                f'<ul class="news-list honors">{rows}</ul>',
+            )
+        )
+
     alumni = data.get("alumni", [])
     if alumni:
         rows = "".join(

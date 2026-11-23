@@ -67,5 +67,48 @@
     }
   ],
   "alumni_title": "Alumni",
-  "alumni": []
+  "alumni": [],
+  "honors_title": "Honors and awards",
+  "honors": [
+    {
+      "year": "2026-2027",
+      "text": "Martinson Faculty Fellow, Georgia Tech"
+    },
+    {
+      "year": "2026",
+      "text": "Junior Faculty Teaching Excellence Award, Georgia Tech"
+    },
+    {
+      "year": "2026",
+      "text": "Global Sustainability Award, Educator Category, TiE Atlanta and partners"
+    },
+    {
+      "year": "2025-2027",
+      "text": "BBISS Faculty Fellow, Georgia Tech"
+    },
+    {
+      "year": "2025",
+      "text": "Student Recognition of Excellence in Teaching, Georgia Tech CIOS Honor Roll"
+    },
+    {
+      "year": "2025",
+      "text": "Research Excellence Award in Green Infrastructure"
+    },
+    {
+      "year": "2023",
+      "text": "Outstanding Faculty Award, Georgia Tech School of Building Construction"
+    },
+    {
+      "year": "2023",
+      "text": "Golden Torch Award, Graduate Student of the Year, National Society of Black Engineers"
+    },
+    {
+      "year": "2023",
+      "text": "Paul E. Torgersen Research Excellence Award, Virginia Tech"
+    },
+    {
+      "year": "2023",
+      "text": "Outstanding Dissertation Award (STEM), Virginia Tech"
+    }
+  ]
 }
