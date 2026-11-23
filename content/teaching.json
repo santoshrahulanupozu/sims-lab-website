@@ -3,66 +3,61 @@
   "intro": [
     "Dr. Fanijo teaches construction materials, building systems and sustainable construction technologies at the undergraduate and graduate levels in the School of Building Construction."
   ],
-  "terms": [
+  "courses_title": "Courses",
+  "courses": [
     {
-      "name": "Spring",
-      "courses": [
-        {
-          "code": "BC 2632",
-          "name": "Construction Materials and Methods",
-          "image": "assets/img/course-materials-methods.webp",
-          "tagline": "Connecting materials to methods, from the foundation up.",
-          "description": [
-            "An introduction to the core building systems of modern construction: foundations, structural framing, envelopes and interior finishes, and how wood, steel, concrete, masonry and glass are selected and integrated.",
-            "Students complete a project evaluation based on an on-site visit, analysing materials, methods and equipment while assessing quality assurance practices."
-          ],
-          "points": [
-            "Goal: build a practical foundation for understanding how buildings are designed and constructed."
-          ]
-        }
+      "code": "BC 2632",
+      "name": "Construction Materials and Methods",
+      "term": "Spring",
+      "image": "assets/img/course-materials-methods.webp",
+      "tagline": "Connecting materials to methods, from the foundation up.",
+      "description": [
+        "An introduction to the core building systems of modern construction: foundations, structural framing, envelopes and interior finishes, and how wood, steel, concrete, masonry and glass are selected and integrated.",
+        "Students complete a project evaluation based on an on-site visit, analysing materials, methods and equipment while assessing quality assurance practices."
+      ],
+      "points": [
+        "Goal: build a practical foundation for understanding how buildings are designed and constructed."
       ]
     },
     {
-      "name": "Fall",
-      "courses": [
-        {
-          "code": "BC 3640",
-          "name": "Construction Mechanics",
-          "image": "assets/img/course-construction-mechanics.webp",
-          "tagline": "Understand the forces. Predict the behavior. Build with confidence.",
-          "description": [
-            "Every building must safely transfer loads from the roof to the foundation. Students learn how buildings and their structural components respond to loads, forces and stresses, and how material properties shape structural performance."
-          ],
-          "points": [
-            "Goal: look at a building and understand how loads move through it, and why that matters during construction."
-          ]
-        },
-        {
-          "code": "BC 4710",
-          "name": "Green Construction",
-          "image": "assets/img/course-green-construction.webp",
-          "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
-          "description": [
-            "The strategies, technologies, materials and rating systems shaping high-performance buildings, taught through case studies, industry perspectives and project-based learning.",
-            "A flipped-classroom course: students study LEED preparation materials before class, then return for discussion, case analysis and peer debate. Several have gone on to earn the LEED Green Associate credential."
-          ],
-          "points": [
-            "Goal: move beyond knowing sustainability certifications and critically evaluate how buildings achieve better environmental, economic and human performance.",
-            "Signature project: a net-zero building design reviewed by LEED-accredited industry professionals."
-          ]
-        },
-        {
-          "code": "BC 6002",
-          "name": "Issues in Sustainable Construction",
-          "image": "assets/img/course-issues-sustainable.webp",
-          "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
-          "description": [
-            "The graduate counterpart to Green Construction, covering the strategies, technologies, materials and rating systems behind high-performance buildings, with site visits and guest speakers alongside case studies and project work."
-          ],
-          "points": [
-            "Goal: critically evaluate how buildings achieve better environmental, economic and human performance."
-          ]
-        }
+      "code": "BC 3640",
+      "name": "Construction Mechanics",
+      "term": "Fall",
+      "image": "assets/img/course-construction-mechanics.webp",
+      "tagline": "Understand the forces. Predict the behavior. Build with confidence.",
+      "description": [
+        "Every building must safely transfer loads from the roof to the foundation. Students learn how buildings and their structural components respond to loads, forces and stresses, and how material properties shape structural performance."
+      ],
+      "points": [
+        "Goal: look at a building and understand how loads move through it, and why that matters during construction."
+      ]
+    },
+    {
+      "code": "BC 4710",
+      "name": "Green Construction",
+      "term": "Fall",
+      "image": "assets/img/course-green-construction.webp",
+      "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
+      "description": [
+        "The strategies, technologies, materials and rating systems shaping high-performance buildings, taught through case studies, industry perspectives and project-based learning.",
+        "A flipped-classroom course: students study LEED preparation materials before class, then return for discussion, case analysis and peer debate. Several have gone on to earn the LEED Green Associate credential."
+      ],
+      "points": [
+        "Goal: move beyond knowing sustainability certifications and critically evaluate how buildings achieve better environmental, economic and human performance.",
+        "Signature project: a net-zero building design reviewed by LEED-accredited industry professionals."
+      ]
+    },
+    {
+      "code": "BC 6002",
+      "name": "Issues in Sustainable Construction",
+      "term": "Fall",
+      "image": "assets/img/course-issues-sustainable.webp",
+      "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
+      "description": [
+        "The graduate counterpart to Green Construction, covering the strategies, technologies, materials and rating systems behind high-performance buildings, with site visits and guest speakers alongside case studies and project work."
+      ],
+      "points": [
+        "Goal: critically evaluate how buildings achieve better environmental, economic and human performance."
       ]
     }
   ],

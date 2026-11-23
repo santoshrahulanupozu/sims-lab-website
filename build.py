@@ -427,10 +427,16 @@ def render_teaching(site) -> str:
         if cards:
             out.append(section(term.get("name", ""), f'<div class="grid cols-2">{cards}</div>'))
 
-    # Flat list, for when courses are not grouped by term.
+    # Flat list, for when courses are not grouped by term. Each card carries
+    # its own term tag instead.
     flat = "".join(_course_card(c) for c in data.get("courses", []))
     if flat:
-        out.append(f'<section class="section"><div class="grid cols-2">{flat}</div></section>')
+        out.append(
+            section(
+                data.get("courses_title", ""),
+                f'<div class="grid cols-4">{flat}</div>',
+            )
+        )
 
     gallery = data.get("gallery", [])
     if gallery:

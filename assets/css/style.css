@@ -158,6 +158,7 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 .grid { display: grid; gap: 1.5rem; }
 .cols-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .cols-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.cols-4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 
 .card {
   background: #fff; border: 1px solid var(--rule); border-radius: var(--radius);
@@ -293,6 +294,14 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 }
 .course-tagline { margin: .3rem 0 .7rem; font-style: italic; color: var(--ink-soft); }
 .course-points { margin: .7rem 0 0; padding-left: 1.1rem; font-size: .93rem; color: var(--ink-soft); }
+/* Four courses across: the cards are narrower, so the photo and the type
+   scale down with them. */
+.cols-4 .course-photo { height: 150px; }
+.cols-4 .course-body { padding: 1.1rem 1.1rem 1.3rem; }
+.cols-4 .course-body h3 { font-size: 1.1rem; }
+.cols-4 .course-body p { font-size: .9rem; }
+.cols-4 .course-points { font-size: .85rem; }
+
 .term-tag {
   display: inline-block; margin-bottom: .6rem; font-size: .72rem;
   text-transform: uppercase; letter-spacing: 1px; font-weight: 700;

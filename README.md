@@ -18,7 +18,7 @@ the site automatically on every push.
 | Research areas and funding | `content/research.json` |
 | Instruments and facilities | `content/equipment.json` |
 | Publication list | `content/publications.json` |
-| Courses by term, teaching philosophy, photo gallery, awards | `content/teaching.json` |
+| Courses, teaching philosophy, photo gallery, awards | `content/teaching.json` |
 | News items | `content/news.json` |
 | Open positions | `content/join.json` |
 | Address, email, office, map | `content/contact.json` |
