@@ -1,18 +1,30 @@
 {
   "hero": {
-    "eyebrow": "School of Building Construction · Georgia Institute of Technology",
+    "logo": "assets/img/gt-logo.svg",
+    "eyebrow": "School of Building Construction, College of Design",
     "title": "Sustainable Infrastructure Materials Lab",
     "tagline": "Advancing low-carbon infrastructure materials across their full life cycle.",
-    "cta_label": "About the lab",
-    "cta_url": "#about",
+    "buttons": [
+      {
+        "label": "About the lab",
+        "url": "#about"
+      }
+    ],
     "image": "assets/img/course-materials-methods.webp"
   },
   "about_title": "About the SIMs Lab",
   "about": [
     "The Sustainable Infrastructure Materials (SIMs) Lab, directed by **Dr. Ebenezer Fanijo**, studies the material science and life-cycle assessment of sustainable construction materials and low-carbon cement alternatives.",
-    "The group integrates advanced characterization technologies, computational modeling, and machine learning to evaluate material reactivity, durability, and performance — ultimately advancing low-carbon infrastructure materials across their full life cycle.",
+    "The group integrates advanced characterization technologies, computational modeling, and machine learning to evaluate material reactivity, durability, and performance, ultimately advancing low-carbon infrastructure materials across their full life cycle.",
     "The lab is based in the School of Building Construction, College of Design, at the Georgia Institute of Technology."
   ],
+  "about_portrait": {
+    "image": "assets/img/fanijo.webp",
+    "name": "Ebenezer Fanijo, Ph.D., P.E.",
+    "role": "Assistant Professor, Director of the SIMs Lab",
+    "link_label": "Meet the group",
+    "link_url": "members.html"
+  },
   "highlights_title": "Research at a glance",
   "highlights": [
     {
@@ -47,5 +59,21 @@
     }
   ],
   "stats": [],
-  "news_count": 4
+  "feature": {
+    "title": "Learning by building",
+    "body": [
+      "Teaching in the group runs on hands-on work. Students cast their own concrete mixes from 3D-printed molds, walk active Atlanta job sites such as Science Square and 1050 Brickworks, and design net-zero buildings reviewed by LEED-accredited professionals.",
+      "The approach has earned Dr. Fanijo the Institute's Junior Faculty Teaching Excellence Award and the Global Sustainability Award in the educator category."
+    ],
+    "image": "assets/img/teaching-collage.webp",
+    "link_label": "See the courses",
+    "url": "teaching.html"
+  },
+  "news_count": 4,
+  "affiliation": {
+    "logo": "assets/img/gt-logo.svg",
+    "alt": "Georgia Tech",
+    "url": "https://bc.gatech.edu/",
+    "text": "The SIMs Lab is part of the School of Building Construction in the College of Design at the Georgia Institute of Technology, Atlanta."
+  }
 }

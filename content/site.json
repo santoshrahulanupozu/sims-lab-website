@@ -7,7 +7,7 @@
   "copyright_year": 2026,
   "hidden_pages": ["equipment.html"],
   "footer_links": [
-    { "label": "Google Scholar", "url": "GOOGLE_SCHOLAR_URL" },
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en" },
     { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" },
     { "label": "School of Building Construction", "url": "https://bc.gatech.edu/" },
     { "label": "Contact", "url": "contact.html" }

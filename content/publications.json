@@ -2,10 +2,10 @@
   "title": "Publications",
   "intro": [
     "Selected peer-reviewed work from the lab's time at Georgia Tech.",
-    "For Dr. Fanijo's complete publication record, including work prior to Georgia Tech, see his [Google Scholar profile](GOOGLE_SCHOLAR_URL)."
+    "For Dr. Fanijo's complete publication record, including work prior to Georgia Tech, see his [Google Scholar profile](https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en)."
   ],
   "profile_links": [
-    { "label": "Google Scholar", "url": "GOOGLE_SCHOLAR_URL" },
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en" },
     { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" }
   ],
   "items": [

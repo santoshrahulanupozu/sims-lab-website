@@ -120,6 +120,8 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: var(--accent); margin: 1rem auto;
 }
 .hero-tagline { font-size: 1.15rem; color: rgba(255, 255, 255, .92); margin: 0 auto 1.6rem; }
+.hero-logo { width: 190px; margin: 0 auto 1.6rem; opacity: .95; }
+.hero-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin: 0; }
 
 .button {
   display: inline-block; background: var(--accent); color: #fff;
@@ -131,6 +133,8 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   border: 1.5px solid var(--accent); margin: 0 .4rem .5rem 0;
 }
 .button.ghost:hover { background: var(--accent); color: #fff; }
+.button.ghost-light { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, .7); }
+.button.ghost-light:hover { background: #fff; color: var(--ink); border-color: #fff; }
 
 /* --------------------------------------------------------------- layout */
 
@@ -159,7 +163,43 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: #fff; border: 1px solid var(--rule); border-radius: var(--radius);
   padding: 1.4rem; box-shadow: var(--shadow);
 }
-.highlight h3 { color: var(--accent); }
+.highlight { position: relative; padding-top: 1.7rem; }
+.highlight h3 { color: var(--accent); padding-right: 2.6rem; }
+.highlight-num {
+  position: absolute; top: .9rem; right: 1.2rem;
+  font-family: var(--font-display); font-size: 1.6rem; line-height: 1;
+  color: var(--rule); letter-spacing: 1px;
+}
+
+/* About section with the PI's portrait beside it */
+.about-split { display: grid; grid-template-columns: 1.6fr .8fr; gap: 2.5rem; align-items: start; }
+.about-portrait { margin: 0; text-align: center; }
+.about-portrait img {
+  width: 100%; max-width: 260px; margin: 0 auto; border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.about-portrait figcaption { margin-top: .7rem; font-size: .92rem; }
+.about-portrait strong { display: block; }
+.about-portrait span { display: block; color: var(--ink-faint); font-size: .88rem; }
+
+/* Full-width image band */
+.feature-band { background: var(--bg-soft); border-block: 1px solid var(--rule); margin-top: 3rem; }
+.feature-inner {
+  max-width: var(--max); margin: 0 auto; padding: 3.5rem 1.25rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center;
+}
+.feature-text h2 { margin-bottom: .9rem; }
+.feature-figure img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* Institutional affiliation strip */
+.affiliation { background: #11151d; padding: 2.2rem 1.25rem; }
+.affiliation-inner {
+  max-width: var(--max); margin: 0 auto; display: flex; align-items: center;
+  justify-content: center; gap: 1.8rem; flex-wrap: wrap; text-align: center;
+}
+.affiliation-logo { width: 230px; max-width: 60vw; opacity: .95; }
+.affiliation p { margin: 0; color: #c7ccd6; font-size: .95rem; max-width: 460px; text-align: left; }
+.site-footer { margin-top: 0; }
 .more { font-weight: 600; font-size: .92rem; display: inline-block; margin-top: .6rem; }
 
 .stats-band { background: var(--bg-soft); max-width: none; }
@@ -175,7 +215,9 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 
 /* --------------------------------------------------------------- members */
 
-.grid.members { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+.grid.members { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.grid.members.single { grid-template-columns: minmax(0, 680px); }
+.grid.members.single .member-photo { width: 150px; height: 150px; flex-basis: 150px; }
 .member { display: flex; gap: 1.1rem; align-items: flex-start; }
 .member-photo {
   width: 108px; height: 108px; border-radius: 50%; object-fit: cover;
@@ -301,6 +343,10 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 /* ------------------------------------------------------------ responsive */
 
 @media (max-width: 860px) {
+  .about-split { grid-template-columns: 1fr; }
+  .about-portrait img { max-width: 220px; }
+  .feature-inner { grid-template-columns: 1fr; }
+  .affiliation p { text-align: center; }
   .research-area { grid-template-columns: 1fr; }
   .research-area.flip .research-text { order: 0; }
   .contact-grid { grid-template-columns: 1fr; }

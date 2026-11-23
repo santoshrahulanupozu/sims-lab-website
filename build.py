@@ -119,34 +119,49 @@ def render_home(site) -> str:
 
     hero = home.get("hero", {})
     bg = hero.get("image", "")
+    buttons = "".join(
+        f'<a class="button{"" if i == 0 else " ghost-light"}" href="{e(b.get("url", "#about"))}">'
+        f'{e(b.get("label"))}</a>'
+        for i, b in enumerate(hero.get("buttons", []))
+    )
     parts.append(
-        f"""
-<header class="hero"{f' style="--hero-image:url({e(bg)})"' if bg else ''}>
-  <div class="hero-inner">
-    <p class="hero-eyebrow">{e(hero.get('eyebrow', ''))}</p>
-    <h1 class="hero-title">{e(hero.get('title', site.get('lab_name', '')))}</h1>
-    <p class="hero-tagline">{e(hero.get('tagline', ''))}</p>
-    {f'<a class="button" href="{e(hero.get("cta_url", "#about"))}">{e(hero.get("cta_label"))}</a>' if hero.get("cta_label") else ''}
-  </div>
-</header>"""
+        '<header class="hero"'
+        + maybe(bg, ' style="--hero-image:url({v})"')
+        + '><div class="hero-inner">'
+        + maybe(hero.get("logo"), '<img class="hero-logo" src="{v}" alt="Georgia Tech">')
+        + maybe(hero.get("eyebrow"), '<p class="hero-eyebrow">{v}</p>')
+        + f'<h1 class="hero-title">{e(hero.get("title", site.get("lab_name", "")))}</h1>'
+        + maybe(hero.get("tagline"), '<p class="hero-tagline">{v}</p>')
+        + (f'<p class="hero-actions">{buttons}</p>' if buttons else "")
+        + "</div></header>"
     )
 
-    parts.append(
-        section(
-            home.get("about_title", "About the lab"),
-            paragraphs(home.get("about")),
-            id_="about",
+    # About, optionally beside a portrait of the PI.
+    about_body = paragraphs(home.get("about"))
+    portrait = home.get("about_portrait", {})
+    if portrait.get("image"):
+        about_body = (
+            f'<div class="about-split"><div class="about-text">{about_body}'
+            + maybe(portrait.get("link_url"), '<a class="more" href="{v}">')
+            + e(portrait.get("link_label", ""))
+            + ("</a>" if portrait.get("link_url") else "")
+            + "</div><figure class='about-portrait'>"
+            + img(portrait.get("image"), portrait.get("name", ""))
+            + "<figcaption>"
+            + maybe(portrait.get("name"), "<strong>{v}</strong>")
+            + maybe(portrait.get("role"), "<span>{v}</span>")
+            + "</figcaption></figure></div>"
         )
-    )
+    parts.append(section(home.get("about_title", "About the lab"), about_body, id_="about"))
 
     highlights = home.get("highlights", [])
     if highlights:
         cards = "".join(
-            f'<article class="card highlight">'
+            f'<article class="card highlight"><span class="highlight-num">{i:02d}</span>'
             f'<h3>{e(h.get("title"))}</h3><p>{rich(h.get("text"))}</p>'
             + maybe(h.get("url"), '<a class="more" href="{v}">Learn more</a>')
             + "</article>"
-            for h in highlights
+            for i, h in enumerate(highlights, 1)
         )
         parts.append(
             section(
@@ -164,6 +179,21 @@ def render_home(site) -> str:
         )
         parts.append(f'<section class="section stats-band"><div class="stats">{items}</div></section>')
 
+    # Full-width image band with a short pitch beside it.
+    feature = home.get("feature", {})
+    if feature.get("image"):
+        parts.append(
+            '<section class="feature-band"><div class="feature-inner">'
+            + f'<div class="feature-text"><h2>{e(feature.get("title"))}</h2>'
+            + paragraphs(feature.get("body"))
+            + maybe(feature.get("url"), '<a class="button" href="{v}">')
+            + e(feature.get("link_label", ""))
+            + ("</a>" if feature.get("url") else "")
+            + "</div>"
+            + f'<div class="feature-figure">{img(feature.get("image"), feature.get("title", ""))}</div>'
+            + "</div></section>"
+        )
+
     if news:
         recent = "".join(
             f'<li><time>{e(n.get("date"))}</time><p>{rich(n.get("text"))}</p></li>'
@@ -175,6 +205,18 @@ def render_home(site) -> str:
                 f'<ul class="news-list">{recent}</ul>'
                 '<a class="more" href="news.html">All news &rarr;</a>',
             )
+        )
+
+    # Institutional affiliation strip.
+    aff = home.get("affiliation", {})
+    if aff.get("logo"):
+        parts.append(
+            '<section class="affiliation"><div class="affiliation-inner">'
+            + maybe(aff.get("url"), '<a href="{v}">')
+            + f'<img class="affiliation-logo" src="{e(aff.get("logo"))}" alt="{e(aff.get("alt", "Georgia Tech"))}">'
+            + ("</a>" if aff.get("url") else "")
+            + maybe(aff.get("text"), "<p>{v}</p>")
+            + "</div></section>"
         )
 
     return "".join(parts)
@@ -209,10 +251,14 @@ def render_members(site) -> str:
     data = load("members")
     out = [page_header(data.get("title", "Members"), data.get("intro"))]
     for group in data.get("groups", []):
-        cards = "".join(_member_card(m) for m in group.get("people", []))
-        if not cards:
+        people = group.get("people", [])
+        if not people:
             continue
-        out.append(section(group.get("name", ""), f'<div class="grid members">{cards}</div>'))
+        cards = "".join(_member_card(m) for m in people)
+        # A lone member (usually the PI) gets one wide card instead of a
+        # narrow column with two empty ones beside it.
+        cls = "grid members single" if len(people) == 1 else "grid members"
+        out.append(section(group.get("name", ""), f'<div class="{cls}">{cards}</div>'))
     alumni = data.get("alumni", [])
     if alumni:
         rows = "".join(

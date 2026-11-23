@@ -13,7 +13,7 @@
           "image": "assets/img/guest-lectures.webp",
           "tagline": "Understand the forces. Predict the behavior. Build with confidence.",
           "description": [
-            "Every building must safely transfer loads from the roof to the foundation — but how does that actually happen?",
+            "Every building must safely transfer loads from the roof to the foundation. But how does that actually happen?",
             "Students learn how buildings and their structural components respond to loads, forces and stresses, and how the properties of construction materials influence structural performance. The course connects fundamental mechanics to real buildings and construction applications, so students understand not just how to calculate, but why structures behave the way they do."
           ],
           "points": [
@@ -24,7 +24,7 @@
           "code": "BC 4710",
           "name": "Green Construction",
           "image": "assets/img/course-green-construction.webp",
-          "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources — and still perform better?",
+          "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
           "description": [
             "The course explores the strategies, technologies, materials and rating systems shaping the future of high-performance and sustainable buildings. Students connect classroom concepts with real-world construction practice through case studies, industry perspectives, hands-on activities and project-based learning.",
             "It is taught with a flipped-classroom model developed with support from the Center for Teaching and Learning: students study LEED preparation materials before class, then return for structured discussion, case analysis and peer debate. Several students have gone on to earn the LEED Green Associate credential."
@@ -45,7 +45,7 @@
           "image": "assets/img/course-materials-methods.webp",
           "tagline": "Connecting materials to methods, from the foundation up.",
           "description": [
-            "An introduction to the core building systems that shape modern construction: foundations, structural framing, building envelopes and interior finishes. Students learn how key construction materials — wood, steel, concrete, masonry and glass — are selected, used and integrated into real projects.",
+            "An introduction to the core building systems that shape modern construction: foundations, structural framing, building envelopes and interior finishes. Students learn how key construction materials such as wood, steel, concrete, masonry and glass are selected, used and integrated into real projects.",
             "Students complete a comprehensive project evaluation based on an on-site visit, analysing materials, methods, systems and equipment while assessing quality assurance and quality control practices. The project is aligned with ACCE Student Learning Outcomes and structured with milestones to promote progressive mastery."
           ],
           "points": [
@@ -73,7 +73,7 @@
     },
     {
       "image": "assets/img/site-visits.webp",
-      "caption": "Atlanta as a living laboratory — site visits to Science Square, 1050 Brickworks, the Student-Athlete Performance Center and North Block, where students evaluate detailing, material selection and construction sequencing in real time."
+      "caption": "Atlanta as a living laboratory, with site visits to Science Square, 1050 Brickworks, the Student-Athlete Performance Center and North Block, where students evaluate detailing, material selection and construction sequencing in real time."
     },
     {
       "image": "assets/img/green-roof-prototype.webp",
@@ -87,7 +87,7 @@
   "awards_title": "Teaching recognition",
   "awards": [
     "Institute Junior Faculty Teaching Excellence Award, Georgia Tech",
-    "Global Sustainability Award — Educator Category",
+    "Global Sustainability Award (Educator Category)",
     "Students' Choice Teaching Excellence Award",
     "School of Building Construction Outstanding Faculty Award",
     "Repeated recognition on the CIOS Honor Roll"

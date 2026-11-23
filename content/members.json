@@ -8,7 +8,7 @@
         {
           "name": "Ebenezer Fanijo, Ph.D., P.E.",
           "role": "Assistant Professor · Director, SIMs Lab",
-          "photo": "",
+          "photo": "assets/img/fanijo.webp",
           "email": "ebenezer.fanijo@design.gatech.edu",
           "focus": "Material science and life-cycle assessment of sustainable construction materials and low-carbon cement alternatives. BBISS Fellow and licensed Professional Engineer.",
           "details": [
@@ -18,8 +18,14 @@
             "B.S., Building Construction (first-class honors), Obafemi Awolowo University, Nigeria, 2015"
           ],
           "links": [
-            { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" },
-            { "label": "Google Scholar", "url": "GOOGLE_SCHOLAR_URL" }
+            {
+              "label": "Georgia Tech profile",
+              "url": "https://bc.gatech.edu/people/ebenezer-fanijo"
+            },
+            {
+              "label": "Google Scholar",
+              "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en"
+            }
           ]
         }
       ]
@@ -36,7 +42,9 @@
           "role": "Ph.D. Student · Graduate Research Assistant",
           "photo": "",
           "focus": "Research topic in one line.",
-          "details": ["B.S., Field, University, YEAR"]
+          "details": [
+            "B.S., Field, University, YEAR"
+          ]
         }
       ]
     },
@@ -47,7 +55,9 @@
           "name": "ADD NAME",
           "role": "Graduate Teaching Assistant",
           "photo": "",
-          "details": ["TA for BC 2632 - Construction Materials and Methods, Spring 2026"]
+          "details": [
+            "TA for BC 2632 - Construction Materials and Methods, Spring 2026"
+          ]
         }
       ]
     },
