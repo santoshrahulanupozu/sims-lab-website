@@ -1,0 +1,8 @@
+{
+  "title": "Equipment",
+  "intro": "Instruments and facilities available to the group.",
+  "items": [
+    { "name": "Instrument name", "model": "Manufacturer, Model", "description": "What it measures and what it is used for in the lab.", "image": "" },
+    { "name": "Instrument name", "model": "Manufacturer, Model", "description": "What it measures and what it is used for in the lab.", "image": "" }
+  ]
+}

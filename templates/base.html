@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>:root { --accent: {{accent}}; }</style>
+</head>
+<body class="{{body_class}}">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-name">{{short_name}}</span>
+        <span class="brand-sub">{{institution}}</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="nav-links">{{nav}}</div>
+  </div>
+</nav>
+
+<main id="main">
+{{body}}
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-name">{{site_name}}</p>
+      <p class="footer-sub">{{institution}}</p>
+    </div>
+    <div class="footer-links">{{footer_links}}</div>
+  </div>
+  <p class="footer-legal">&copy; {{year}} {{site_name}}. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

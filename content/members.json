@@ -1,0 +1,72 @@
+{
+  "title": "Members",
+  "intro": "The people who make up the group.",
+  "groups": [
+    {
+      "name": "Principal Investigator",
+      "people": [
+        {
+          "name": "Prof. PROFESSOR NAME",
+          "role": "Assistant / Associate / Full Professor",
+          "photo": "",
+          "email": "name@university.edu",
+          "focus": "Short statement of research interests.",
+          "details": [
+            "Ph.D., Field, University, YEAR",
+            "M.S., Field, University, YEAR",
+            "B.S., Field, University, YEAR"
+          ],
+          "links": [
+            { "label": "Google Scholar", "url": "https://scholar.google.com/" },
+            { "label": "CV", "url": "#" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Postdoctoral Researchers",
+      "people": [
+        {
+          "name": "Dr. Example Postdoc",
+          "role": "Postdoctoral Fellow",
+          "photo": "",
+          "email": "",
+          "details": ["Ph.D., Field, University, YEAR", "B.S., Field, University, YEAR"]
+        }
+      ]
+    },
+    {
+      "name": "Graduate Research Assistants",
+      "people": [
+        {
+          "name": "Example GRA",
+          "role": "Ph.D. Student · Graduate Research Assistant",
+          "photo": "",
+          "focus": "Thesis topic in one line.",
+          "details": ["B.S., Field, University, YEAR"]
+        }
+      ]
+    },
+    {
+      "name": "Graduate Teaching Assistants",
+      "people": [
+        {
+          "name": "Example GTA",
+          "role": "M.S. Student · Graduate Teaching Assistant",
+          "photo": "",
+          "details": ["TA for COURSE 0000, Term YEAR"]
+        }
+      ]
+    },
+    {
+      "name": "Undergraduate Researchers",
+      "people": [
+        { "name": "Example Undergraduate", "role": "Undergraduate Researcher", "photo": "", "details": ["B.S. Field, expected YEAR"] }
+      ]
+    }
+  ],
+  "alumni_title": "Alumni",
+  "alumni": [
+    { "name": "Example Alum", "role": "Ph.D. Student", "years": "20XX–20XX", "now": "Position, Organisation" }
+  ]
+}

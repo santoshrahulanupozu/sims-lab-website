@@ -1,0 +1,12 @@
+{
+  "title": "Contact",
+  "intro": "",
+  "details": [
+    { "label": "Email", "value": "[name@university.edu](mailto:name@university.edu)" },
+    { "label": "Office", "value": "Building, Room 000" },
+    { "label": "Lab", "value": "Building, Room 000" },
+    { "label": "Phone", "value": "+1 (000) 000-0000" },
+    { "label": "Mailing address", "value": "Department of ____, University, Street, City, State ZIP" }
+  ],
+  "map_embed": ""
+}

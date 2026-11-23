@@ -1,0 +1,14 @@
+{
+  "lab_name": "PROFESSOR NAME Lab",
+  "short_name": "PROFESSOR NAME Lab",
+  "institution": "Department · University",
+  "description": "Research group of Prof. PROFESSOR NAME — publications, people, teaching and open positions.",
+  "accent_color": "#9e1b32",
+  "copyright_year": 2026,
+  "hidden_pages": [],
+  "footer_links": [
+    { "label": "Google Scholar", "url": "https://scholar.google.com/" },
+    { "label": "Department", "url": "https://example.edu/" },
+    { "label": "Contact", "url": "contact.html" }
+  ]
+}

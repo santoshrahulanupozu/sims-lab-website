@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "eyebrow": "Department · University",
+    "title": "Welcome to the PROFESSOR NAME Lab",
+    "tagline": "One sentence describing what the lab studies and why it matters.",
+    "cta_label": "About the lab",
+    "cta_url": "#about",
+    "image": ""
+  },
+  "about_title": "About the lab",
+  "about": [
+    "Replace this paragraph with an overview of the group: the central research question, the methods used, and the problems the work addresses.",
+    "A second paragraph can describe the lab's collaborations, facilities and the kind of training students receive here."
+  ],
+  "highlights_title": "Research at a glance",
+  "highlights": [
+    { "title": "Research area one", "text": "A two-line summary of the first research thrust.", "url": "research.html" },
+    { "title": "Research area two", "text": "A two-line summary of the second research thrust.", "url": "research.html" },
+    { "title": "Research area three", "text": "A two-line summary of the third research thrust.", "url": "research.html" }
+  ],
+  "stats": [
+    { "value": "00", "label": "Peer-reviewed papers" },
+    { "value": "00", "label": "Group members" },
+    { "value": "$0M", "label": "Research funding" },
+    { "value": "0000", "label": "Lab founded" }
+  ],
+  "news_count": 4
+}

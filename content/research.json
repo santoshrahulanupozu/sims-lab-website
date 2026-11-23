@@ -1,0 +1,29 @@
+{
+  "title": "Research",
+  "intro": "Themes the group works on, the questions behind them, and the approaches used.",
+  "areas": [
+    {
+      "id": "area-one",
+      "title": "Research area one",
+      "body": [
+        "Describe the motivation for this line of work and the gap it addresses.",
+        "Describe the approach: experiments, models, field work, instrumentation."
+      ],
+      "points": ["Key question or capability", "Key question or capability"],
+      "image": "",
+      "caption": ""
+    },
+    {
+      "id": "area-two",
+      "title": "Research area two",
+      "body": ["Describe the second research thrust."],
+      "points": [],
+      "image": "",
+      "caption": ""
+    }
+  ],
+  "funding_title": "Funding",
+  "funding": [
+    { "title": "Project title", "sponsor": "Funding agency, Award #000000", "years": "20XX–20XX", "role": "Role: PI / Co-PI" }
+  ]
+}

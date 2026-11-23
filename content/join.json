@@ -1,0 +1,24 @@
+{
+  "title": "Join us",
+  "intro": "The group is looking for curious, self-motivated people at every level.",
+  "openings": [
+    {
+      "title": "Ph.D. students",
+      "body": ["Describe what you look for, the background expected, and funding available."],
+      "points": ["Expected background", "Funding / assistantship details", "Application deadline"]
+    },
+    {
+      "title": "Postdoctoral researchers",
+      "body": ["State whether a position is currently open and what it involves."],
+      "points": []
+    },
+    {
+      "title": "Undergraduate researchers",
+      "body": ["Describe how undergraduates can get involved, including credit or paid options."],
+      "points": []
+    }
+  ],
+  "how_to_apply": [
+    "Email **name@university.edu** with your CV, a short statement of research interests, and transcripts. Please put the position in the subject line."
+  ]
+}

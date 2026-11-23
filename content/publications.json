@@ -1,0 +1,33 @@
+{
+  "title": "Publications",
+  "intro": "Peer-reviewed journal articles, newest first. * denotes a student or postdoc from the group.",
+  "profile_links": [
+    { "label": "Google Scholar", "url": "https://scholar.google.com/" },
+    { "label": "ORCID", "url": "https://orcid.org/" },
+    { "label": "ResearchGate", "url": "https://www.researchgate.net/" }
+  ],
+  "items": [
+    {
+      "year": 2026,
+      "authors": "Student, A.*, Postdoc, B.*, and **PROFESSOR NAME**",
+      "title": "Full title of the paper as published",
+      "venue": "Journal Name",
+      "volume": "12(3)",
+      "pages": "101-115",
+      "doi": "",
+      "url": "",
+      "badges": ["Journal cover"]
+    },
+    {
+      "year": 2025,
+      "authors": "Student, C.* and **PROFESSOR NAME**",
+      "title": "Another paper title",
+      "venue": "Journal Name",
+      "volume": "",
+      "pages": "",
+      "doi": "",
+      "url": "",
+      "badges": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Generated output - rebuilt by build.py and by GitHub Actions
+_site/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

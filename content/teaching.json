@@ -1,0 +1,12 @@
+{
+  "title": "Teaching",
+  "intro": "Courses taught by Prof. PROFESSOR NAME.",
+  "courses": [
+    { "code": "COURSE 0000", "name": "Course title", "terms": "Fall 20XX, Fall 20XX", "description": "One or two lines about the course and who it is for.", "url": "" },
+    { "code": "COURSE 0000", "name": "Course title", "terms": "Spring 20XX", "description": "One or two lines about the course and who it is for.", "url": "" }
+  ],
+  "mentoring_title": "Mentoring",
+  "mentoring": [
+    "A short statement on mentoring philosophy, and how graduate and undergraduate researchers are supported in the group."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "News",
+  "intro": "Awards, new papers, conference talks, and arrivals and departures.",
+  "items": [
+    { "date": "2026-10", "text": "Example news item: a new paper is accepted in *Journal Name*." },
+    { "date": "2026-08", "text": "Example news item: a group member receives an award." },
+    { "date": "2025-09", "text": "Example news item: the lab welcomes a new graduate researcher." }
+  ]
+}
