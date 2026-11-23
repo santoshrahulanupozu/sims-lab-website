@@ -164,8 +164,16 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: #fff; border: 1px solid var(--rule); border-radius: var(--radius);
   padding: 1.4rem; box-shadow: var(--shadow);
 }
-.highlight { position: relative; padding-top: 1.7rem; }
+/* The highlight cards share grid rows too, so the headings, the text and
+   the "Learn more" links line up across the row whatever their length. */
+.highlight {
+  position: relative; padding-top: 1.7rem;
+  display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: .6rem;
+  align-content: start;
+}
+.highlight > * { margin: 0; }
 .highlight h3 { color: var(--accent); padding-right: 2.6rem; }
+.highlight .more { margin-top: 0; align-self: end; }
 .highlight-num {
   position: absolute; top: .9rem; right: 1.2rem;
   font-family: var(--font-display); font-size: 1.6rem; line-height: 1;
@@ -228,13 +236,26 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   display: grid; place-items: center; font-family: var(--font-display);
   font-size: 1.6rem; color: #fff; background: var(--ink-faint);
 }
+/* The six slots of a member card sit on shared grid rows, so the names,
+   roles, addresses and degree lists line up across a row of people even
+   when some of them are blank. */
+.grid.members .member {
+  display: grid; grid-row: span 6; grid-template-rows: subgrid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 1.1rem; row-gap: 0; align-content: start;
+}
+.grid.members .member-photo { grid-column: 1; grid-row: 1 / -1; }
+.grid.members .member-body { display: contents; }
+.grid.members .member-body > * { grid-column: 2; }
 .member-body { min-width: 0; }
-.member-role { margin: 0 0 .4rem; color: var(--accent); font-weight: 600; font-size: .95rem; }
-.member-focus { margin: 0 0 .4rem; font-size: .95rem; color: var(--ink-soft); }
-.member-email { margin: 0 0 .4rem; font-size: .9rem; word-break: break-word; }
-.member-details { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
+.member h3 { margin: 0; }
+.member-role { margin: .25rem 0 0; color: var(--accent); font-weight: 600; font-size: .95rem; }
+.member-focus { margin: .4rem 0 0; font-size: .95rem; color: var(--ink-soft); }
+.member-email { margin: .4rem 0 0; font-size: .9rem; word-break: break-word; }
+.member-details { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
 .member-details li { margin-bottom: .2rem; }
 .member-links { margin: .6rem 0 0; display: flex; gap: .8rem; flex-wrap: wrap; font-size: .9rem; }
+.member-links:empty, .member-details:empty, .member-focus:empty, .member-email:empty { margin: 0; }
 
 .table-wrap { overflow-x: auto; }
 .table { width: 100%; border-collapse: collapse; font-size: .95rem; }
@@ -285,22 +306,45 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 .equipment { padding: 0; overflow: hidden; }
 .equipment-photo { width: 100%; height: 190px; object-fit: cover; }
 .equipment-body { padding: 1.2rem 1.4rem 1.4rem; }
-.course { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-.course-photo { width: 100%; height: 200px; object-fit: cover; }
-.course-body { padding: 1.3rem 1.4rem 1.5rem; }
+/* Course cards.
+
+   Each card lays its six slots on shared grid rows, so the photos, course
+   names, taglines, descriptions and bullet lists all start on the same line
+   across a row of cards however much text each one holds. */
+.course {
+  padding: 0 0 1.3rem;
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  overflow: hidden;
+}
+.course > * { margin: 0; }
+.course > :not(.course-photo) { padding-inline: 1.4rem; }
+.course-photo { overflow: hidden; }
+.course-photo img { width: 100%; height: 200px; object-fit: cover; }
+.course-meta { padding-top: 1.3rem; }
 .course-code {
   margin: 0 0 .2rem; font-family: var(--font-display); color: var(--accent);
   letter-spacing: 1px; font-size: .95rem;
 }
-.course-tagline { margin: .3rem 0 .7rem; font-style: italic; color: var(--ink-soft); }
-.course-points { margin: .7rem 0 0; padding-left: 1.1rem; font-size: .93rem; color: var(--ink-soft); }
+.course-tagline { font-style: italic; color: var(--ink-soft); padding-top: .4rem; }
+.course-text { padding-top: .8rem; }
+.course-text p + p { margin-top: .8rem; }
+.course-points {
+  list-style-position: outside; font-size: .93rem; color: var(--ink-soft);
+  padding-top: .9rem; padding-left: 2.6rem;
+}
+.course-link:not(:empty) { padding-top: .9rem; }
+
 /* Four courses across: the cards are narrower, so the photo and the type
    scale down with them. */
-.cols-4 .course-photo { height: 150px; }
-.cols-4 .course-body { padding: 1.1rem 1.1rem 1.3rem; }
-.cols-4 .course-body h3 { font-size: 1.1rem; }
-.cols-4 .course-body p { font-size: .9rem; }
-.cols-4 .course-points { font-size: .85rem; }
+.cols-4 .course > :not(.course-photo) { padding-inline: 1.1rem; }
+.cols-4 .course-photo img { height: 150px; }
+.cols-4 .course-meta { padding-top: 1.1rem; }
+.cols-4 .course h3 { font-size: 1.1rem; }
+.cols-4 .course p { font-size: .9rem; }
+.cols-4 .course-points { font-size: .85rem; padding-left: 2.3rem; }
 
 .term-tag {
   display: inline-block; margin-bottom: .6rem; font-size: .72rem;
@@ -309,10 +353,17 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   border: 1px solid var(--rule); padding: .2rem .6rem; border-radius: 999px;
 }
 
-.gallery { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
-.shot { margin: 0; }
-.shot img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
-.shot figcaption { margin-top: .5rem; font-size: .9rem; color: var(--ink-faint); }
+/* Two to a row, every frame the same size. The pictures are collages with
+   labels in them, so they are fitted inside the frame rather than cropped to
+   fill it, and the captions below line up as a result. */
+.gallery { display: grid; gap: 1.5rem 2rem; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); }
+.shot { margin: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: .7rem; }
+.shot img {
+  width: 100%; height: 320px; object-fit: contain;
+  background: var(--bg-soft); border: 1px solid var(--rule);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.shot figcaption { margin: 0; font-size: .9rem; color: var(--ink-faint); }
 
 .awards { margin: 0; padding-left: 1.2rem; display: grid; gap: .5rem; }
 

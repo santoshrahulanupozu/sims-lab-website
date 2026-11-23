@@ -233,16 +233,18 @@ def _member_card(m) -> str:
         if m.get("email")
         else ""
     )
+    # As with the course cards, every slot is emitted even when it is empty,
+    # so that names, roles and contact details line up across a row of people.
     return f"""
 <article class="card member">
   {img(m.get('photo'), m.get('name', ''), cls='member-photo')}
   <div class="member-body">
     <h3>{e(m.get('name'))}</h3>
     <p class="member-role">{e(m.get('role'))}</p>
-    {f'<p class="member-focus">{rich(m.get("focus"))}</p>' if m.get("focus") else ''}
-    {email}
-    {f'<ul class="member-details">{details}</ul>' if details else ''}
-    {f'<p class="member-links">{links}</p>' if links else ''}
+    <p class="member-focus">{rich(m.get('focus', ''))}</p>
+    {email or '<p class="member-email"></p>'}
+    <ul class="member-details">{details}</ul>
+    <p class="member-links">{links}</p>
   </div>
 </article>"""
 
@@ -391,17 +393,27 @@ def render_publications(site) -> str:
 
 
 def _course_card(c) -> str:
+    """One course card.
+
+    Every card emits the same six slots in the same order, empty ones
+    included, so that the CSS can put each slot on a shared grid row and the
+    photos, headings, taglines and bullet lists line up across the row.
+    """
     points = "".join(f"<li>{rich(p)}</li>" for p in c.get("points", []))
     return (
         '<article class="card course">'
-        + maybe(c.get("image"), '<img class="course-photo" src="{v}" alt="" loading="lazy">')
-        + '<div class="course-body">'
+        + '<div class="course-photo">'
+        + maybe(c.get("image"), '<img src="{v}" alt="" loading="lazy">')
+        + "</div>"
+        + '<div class="course-meta">'
         + maybe(c.get("term"), '<span class="term-tag">{v}</span>')
         + f'<p class="course-code">{e(c.get("code"))}</p>'
         + f'<h3>{e(c.get("name"))}</h3>'
-        + maybe(c.get("tagline"), '<p class="course-tagline">{v}</p>')
-        + paragraphs(c.get("description"))
-        + (f'<ul class="course-points">{points}</ul>' if points else "")
+        + "</div>"
+        + f'<p class="course-tagline">{rich(c.get("tagline", ""))}</p>'
+        + f'<div class="course-text">{paragraphs(c.get("description"))}</div>'
+        + f'<ul class="course-points">{points}</ul>'
+        + '<div class="course-link">'
         + maybe(c.get("url"), '<a class="more" href="{v}">Course page</a>')
         + "</div></article>"
     )
