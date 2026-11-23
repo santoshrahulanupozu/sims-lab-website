@@ -1,24 +1,33 @@
 {
   "title": "Join us",
-  "intro": "The group is looking for curious, self-motivated people at every level.",
+  "intro": "The SIMs Lab is looking for curious, self-motivated people interested in sustainable construction materials, concrete durability and low-carbon infrastructure.",
   "openings": [
     {
-      "title": "Ph.D. students",
-      "body": ["Describe what you look for, the background expected, and funding available."],
-      "points": ["Expected background", "Funding / assistantship details", "Application deadline"]
+      "title": "Ph.D. and M.S. students",
+      "body": [
+        "Prospective graduate students with a background in civil engineering, building construction, materials science or a related field are encouraged to get in touch. Applicants with laboratory experience in cementitious materials, or with strong computational and data-analysis skills, are a particularly good fit."
+      ],
+      "points": [
+        "Apply through the Georgia Tech School of Building Construction graduate programs",
+        "Email Dr. Fanijo before applying, with your CV and a short statement of research interests"
+      ]
     },
     {
       "title": "Postdoctoral researchers",
-      "body": ["State whether a position is currently open and what it involves."],
+      "body": [
+        "Postdoctoral openings are announced here and through the School of Building Construction when funding becomes available. Enquiries from researchers with relevant expertise are always welcome."
+      ],
       "points": []
     },
     {
       "title": "Undergraduate researchers",
-      "body": ["Describe how undergraduates can get involved, including credit or paid options."],
+      "body": [
+        "Georgia Tech undergraduates can join the lab for research credit or as paid assistants. This is a good route into hands-on laboratory work with concrete, characterization equipment and field testing."
+      ],
       "points": []
     }
   ],
   "how_to_apply": [
-    "Email **name@university.edu** with your CV, a short statement of research interests, and transcripts. Please put the position in the subject line."
+    "Email **[ebenezer.fanijo@design.gatech.edu](mailto:ebenezer.fanijo@design.gatech.edu)** with your CV, a short statement of research interests, and transcripts. Please state the position you are applying for in the subject line."
   ]
 }

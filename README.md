@@ -18,13 +18,17 @@ the site automatically on every push.
 | Research areas and funding | `content/research.json` |
 | Instruments and facilities | `content/equipment.json` |
 | Publication list | `content/publications.json` |
-| Courses and mentoring | `content/teaching.json` |
+| Courses by term, teaching philosophy, photo gallery, awards | `content/teaching.json` |
 | News items | `content/news.json` |
 | Open positions | `content/join.json` |
 | Address, email, office, map | `content/contact.json` |
 
 Photos and figures go in `assets/img/`. Refer to them from JSON as
 `assets/img/filename.jpg`.
+
+To drop a page out of the navigation without deleting it, add its filename to
+`hidden_pages` in `content/site.json` (the Equipment page is hidden this way
+until there is content for it).
 
 In text fields you can use a small amount of Markdown: `**bold**`, `*italic*`
 and `[link text](https://example.com)`.

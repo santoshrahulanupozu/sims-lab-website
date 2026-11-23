@@ -1,29 +1,82 @@
 {
   "title": "Research",
-  "intro": "Themes the group works on, the questions behind them, and the approaches used.",
+  "intro": "The SIMs Lab works on the material science and life-cycle assessment of sustainable construction materials, combining laboratory characterization, computational modeling and machine learning to advance low-carbon infrastructure.",
   "areas": [
     {
-      "id": "area-one",
-      "title": "Research area one",
+      "id": "low-carbon-binders",
+      "title": "Low-carbon cements and geopolymers",
       "body": [
-        "Describe the motivation for this line of work and the gap it addresses.",
-        "Describe the approach: experiments, models, field work, instrumentation."
+        "Portland cement production accounts for a large share of global industrial carbon emissions. The lab develops and evaluates alternative binders — geopolymers, alkali-activated systems and blended cements — that deliver comparable performance at a fraction of the embodied carbon.",
+        "Recent work examines industrial by-products such as calcium carbide residue as supplementary precursors in geopolymer binders."
       ],
-      "points": ["Key question or capability", "Key question or capability"],
+      "points": [
+        "Reactivity and strength development of alternative precursors",
+        "Mix design for alkali-activated and blended systems",
+        "3D-printed cementitious systems"
+      ],
       "image": "",
       "caption": ""
     },
     {
-      "id": "area-two",
-      "title": "Research area two",
-      "body": ["Describe the second research thrust."],
+      "id": "durability",
+      "title": "Concrete durability and service life",
+      "body": [
+        "Durability determines whether a low-carbon material is genuinely sustainable. The group studies the deterioration mechanisms that govern how long concrete infrastructure actually lasts, from alkali-silica reaction in aggregates to corrosion of embedded reinforcement."
+      ],
+      "points": [
+        "Alkali-silica reaction: mechanisms and test methods",
+        "Corrosion kinetics of steel reinforcement",
+        "Highway pavement performance"
+      ],
+      "image": "",
+      "caption": ""
+    },
+    {
+      "id": "characterization",
+      "title": "Advanced characterization and sensing",
+      "body": [
+        "Understanding material behaviour requires measuring it at the right scale. The lab applies advanced surface characterization, non-destructive evaluation and in-situ sensing to quantify what happens inside materials during service.",
+        "This extends to structural health monitoring of transportation infrastructure."
+      ],
+      "points": [
+        "Surface characterization and interferometry",
+        "Non-destructive evaluation",
+        "Infrastructure health monitoring"
+      ],
+      "image": "",
+      "caption": ""
+    },
+    {
+      "id": "circular-materials",
+      "title": "Recycled and by-product materials",
+      "body": [
+        "Construction consumes enormous volumes of virgin material while generating waste streams that are themselves engineered products. The lab evaluates recycled concrete aggregate, industrial residues and other by-products as credible replacements in structural and pavement applications."
+      ],
+      "points": [],
+      "image": "",
+      "caption": ""
+    },
+    {
+      "id": "lca",
+      "title": "Life-cycle assessment",
+      "body": [
+        "A material is only as sustainable as its full life cycle. The group quantifies environmental impact from raw material extraction through construction, service life and end-of-life reuse, so that material choices can be compared on evidence rather than intuition."
+      ],
+      "points": [],
+      "image": "",
+      "caption": ""
+    },
+    {
+      "id": "data-driven",
+      "title": "Computational modeling and machine learning",
+      "body": [
+        "Experimental campaigns are slow and expensive. The lab uses computational modeling and machine learning to predict reactivity, durability and performance, narrowing the experimental search space and accelerating the design of new mixtures."
+      ],
       "points": [],
       "image": "",
       "caption": ""
     }
   ],
   "funding_title": "Funding",
-  "funding": [
-    { "title": "Project title", "sponsor": "Funding agency, Award #000000", "years": "20XX–20XX", "role": "Role: PI / Co-PI" }
-  ]
+  "funding": []
 }

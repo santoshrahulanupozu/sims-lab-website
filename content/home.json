@@ -1,28 +1,51 @@
 {
   "hero": {
-    "eyebrow": "Department · University",
-    "title": "Welcome to the PROFESSOR NAME Lab",
-    "tagline": "One sentence describing what the lab studies and why it matters.",
+    "eyebrow": "School of Building Construction · Georgia Institute of Technology",
+    "title": "Sustainable Infrastructure Materials Lab",
+    "tagline": "Advancing low-carbon infrastructure materials across their full life cycle.",
     "cta_label": "About the lab",
     "cta_url": "#about",
-    "image": ""
+    "image": "assets/img/course-materials-methods.webp"
   },
-  "about_title": "About the lab",
+  "about_title": "About the SIMs Lab",
   "about": [
-    "Replace this paragraph with an overview of the group: the central research question, the methods used, and the problems the work addresses.",
-    "A second paragraph can describe the lab's collaborations, facilities and the kind of training students receive here."
+    "The Sustainable Infrastructure Materials (SIMs) Lab, directed by **Dr. Ebenezer Fanijo**, studies the material science and life-cycle assessment of sustainable construction materials and low-carbon cement alternatives.",
+    "The group integrates advanced characterization technologies, computational modeling, and machine learning to evaluate material reactivity, durability, and performance — ultimately advancing low-carbon infrastructure materials across their full life cycle.",
+    "The lab is based in the School of Building Construction, College of Design, at the Georgia Institute of Technology."
   ],
   "highlights_title": "Research at a glance",
   "highlights": [
-    { "title": "Research area one", "text": "A two-line summary of the first research thrust.", "url": "research.html" },
-    { "title": "Research area two", "text": "A two-line summary of the second research thrust.", "url": "research.html" },
-    { "title": "Research area three", "text": "A two-line summary of the third research thrust.", "url": "research.html" }
+    {
+      "title": "Low-carbon cements and binders",
+      "text": "Geopolymers, alkali-activated systems and supplementary cementitious materials that cut the carbon intensity of concrete.",
+      "url": "research.html#low-carbon-binders"
+    },
+    {
+      "title": "Concrete durability",
+      "text": "Alkali-silica reaction, corrosion of reinforcement and the long-term performance of concrete and pavement systems.",
+      "url": "research.html#durability"
+    },
+    {
+      "title": "Characterization and sensing",
+      "text": "Advanced surface characterization, non-destructive evaluation and structural health monitoring of infrastructure.",
+      "url": "research.html#characterization"
+    },
+    {
+      "title": "Recycled and by-product materials",
+      "text": "Recycled concrete aggregate, carbide residue and industrial by-products reused as engineered construction materials.",
+      "url": "research.html#circular-materials"
+    },
+    {
+      "title": "Life-cycle assessment",
+      "text": "Quantifying the environmental cost of materials from extraction through service life to end of life.",
+      "url": "research.html#lca"
+    },
+    {
+      "title": "Data-driven materials design",
+      "text": "Computational modeling and machine learning applied to mix design, reactivity and performance prediction.",
+      "url": "research.html#data-driven"
+    }
   ],
-  "stats": [
-    { "value": "00", "label": "Peer-reviewed papers" },
-    { "value": "00", "label": "Group members" },
-    { "value": "$0M", "label": "Research funding" },
-    { "value": "0000", "label": "Lab founded" }
-  ],
+  "stats": [],
   "news_count": 4
 }

@@ -1,9 +1,18 @@
 {
   "title": "News",
-  "intro": "Awards, new papers, conference talks, and arrivals and departures.",
+  "intro": "Awards, new papers, site visits and group milestones.",
   "items": [
-    { "date": "2026-10", "text": "Example news item: a new paper is accepted in *Journal Name*." },
-    { "date": "2026-08", "text": "Example news item: a group member receives an award." },
-    { "date": "2025-09", "text": "Example news item: the lab welcomes a new graduate researcher." }
+    {
+      "date": "2025",
+      "text": "New paper in *Frontiers in Materials* on calcium carbide residue as a supplementary precursor in geopolymer binders."
+    },
+    {
+      "date": "2025",
+      "text": "Dr. Fanijo co-authors a chapter on *Transportation Infrastructure Health Monitoring* (IntechOpen)."
+    },
+    {
+      "date": "2025",
+      "text": "Work on AI-assisted balanced mix design published in *Transportation Research Record*."
+    }
   ]
 }

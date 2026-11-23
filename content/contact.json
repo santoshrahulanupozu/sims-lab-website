@@ -1,12 +1,14 @@
 {
   "title": "Contact",
-  "intro": "",
+  "intro": "For prospective students, collaborators and media enquiries.",
   "details": [
-    { "label": "Email", "value": "[name@university.edu](mailto:name@university.edu)" },
-    { "label": "Office", "value": "Building, Room 000" },
-    { "label": "Lab", "value": "Building, Room 000" },
-    { "label": "Phone", "value": "+1 (000) 000-0000" },
-    { "label": "Mailing address", "value": "Department of ____, University, Street, City, State ZIP" }
+    { "label": "Principal Investigator", "value": "Ebenezer Fanijo, Ph.D., P.E." },
+    { "label": "Position", "value": "Assistant Professor · Director, Sustainable Infrastructure Materials (SIMs) Lab" },
+    { "label": "Email", "value": "[ebenezer.fanijo@design.gatech.edu](mailto:ebenezer.fanijo@design.gatech.edu)" },
+    { "label": "Phone", "value": "(404) 894-7103" },
+    { "label": "Office", "value": "Caddell Building, Room 223" },
+    { "label": "Mailing address", "value": "School of Building Construction, College of Design, Georgia Institute of Technology, 280 Ferst Drive NW, Atlanta, GA 30332" },
+    { "label": "Faculty profile", "value": "[bc.gatech.edu/people/ebenezer-fanijo](https://bc.gatech.edu/people/ebenezer-fanijo)" }
   ],
   "map_embed": ""
 }

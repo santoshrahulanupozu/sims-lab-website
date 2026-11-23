@@ -329,21 +329,60 @@ def render_publications(site) -> str:
     return "".join(out)
 
 
+def _course_card(c) -> str:
+    points = "".join(f"<li>{rich(p)}</li>" for p in c.get("points", []))
+    return (
+        '<article class="card course">'
+        + maybe(c.get("image"), '<img class="course-photo" src="{v}" alt="" loading="lazy">')
+        + '<div class="course-body">'
+        + maybe(c.get("term"), '<span class="term-tag">{v}</span>')
+        + f'<p class="course-code">{e(c.get("code"))}</p>'
+        + f'<h3>{e(c.get("name"))}</h3>'
+        + maybe(c.get("tagline"), '<p class="course-tagline">{v}</p>')
+        + paragraphs(c.get("description"))
+        + (f'<ul class="course-points">{points}</ul>' if points else "")
+        + maybe(c.get("url"), '<a class="more" href="{v}">Course page</a>')
+        + "</div></article>"
+    )
+
+
 def render_teaching(site) -> str:
     data = load("teaching")
     out = [page_header(data.get("title", "Teaching"), data.get("intro"))]
-    cards = "".join(
-        f'<article class="card course"><p class="course-code">{e(c.get("code"))}</p>'
-        f'<h3>{e(c.get("name"))}</h3>'
-        f'<p class="muted">{e(c.get("terms"))}</p>'
-        f"<p>{rich(c.get('description'))}</p>"
-        + maybe(c.get("url"), '<a class="more" href="{v}">Course page</a>')
-        + "</article>"
-        for c in data.get("courses", [])
-    )
-    if cards:
-        out.append(f'<section class="section"><div class="grid cols-2">{cards}</div></section>')
-    out.append(section(data.get("mentoring_title", ""), paragraphs(data.get("mentoring"))))
+
+    for term in data.get("terms", []):
+        cards = "".join(_course_card(c) for c in term.get("courses", []))
+        if cards:
+            out.append(section(term.get("name", ""), f'<div class="grid cols-2">{cards}</div>'))
+
+    # Flat list, for when courses are not grouped by term.
+    flat = "".join(_course_card(c) for c in data.get("courses", []))
+    if flat:
+        out.append(f'<section class="section"><div class="grid cols-2">{flat}</div></section>')
+
+    out.append(section(data.get("philosophy_title", ""), paragraphs(data.get("philosophy"))))
+
+    gallery = data.get("gallery", [])
+    if gallery:
+        figures = "".join(
+            '<figure class="shot">'
+            + img(g.get("image"), g.get("caption", ""))
+            + maybe(g.get("caption"), "<figcaption>{v}</figcaption>")
+            + "</figure>"
+            for g in gallery
+        )
+        out.append(
+            section(
+                data.get("gallery_title", "Teaching in action"),
+                f'<div class="gallery">{figures}</div>',
+            )
+        )
+
+    awards = data.get("awards", [])
+    if awards:
+        items = "".join(f"<li>{rich(a)}</li>" for a in awards)
+        out.append(section(data.get("awards_title", "Teaching awards"), f'<ul class="awards">{items}</ul>'))
+
     return "".join(out)
 
 

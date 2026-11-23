@@ -1,48 +1,41 @@
 {
   "title": "Members",
-  "intro": "The people who make up the group.",
+  "intro": "The people of the Sustainable Infrastructure Materials Lab.",
   "groups": [
     {
       "name": "Principal Investigator",
       "people": [
         {
-          "name": "Prof. PROFESSOR NAME",
-          "role": "Assistant / Associate / Full Professor",
+          "name": "Ebenezer Fanijo, Ph.D., P.E.",
+          "role": "Assistant Professor · Director, SIMs Lab",
           "photo": "",
-          "email": "name@university.edu",
-          "focus": "Short statement of research interests.",
+          "email": "ebenezer.fanijo@design.gatech.edu",
+          "focus": "Material science and life-cycle assessment of sustainable construction materials and low-carbon cement alternatives. BBISS Fellow and licensed Professional Engineer.",
           "details": [
-            "Ph.D., Field, University, YEAR",
-            "M.S., Field, University, YEAR",
-            "B.S., Field, University, YEAR"
+            "Ph.D., Civil Engineering, Virginia Tech, 2022",
+            "M.Eng., Materials Science and Engineering, Virginia Tech, 2022",
+            "M.S., Civil Engineering, University of Idaho, 2019",
+            "B.S., Building Construction (first-class honors), Obafemi Awolowo University, Nigeria, 2015"
           ],
           "links": [
-            { "label": "Google Scholar", "url": "https://scholar.google.com/" },
-            { "label": "CV", "url": "#" }
+            { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" },
+            { "label": "Google Scholar", "url": "GOOGLE_SCHOLAR_URL" }
           ]
         }
       ]
     },
     {
       "name": "Postdoctoral Researchers",
-      "people": [
-        {
-          "name": "Dr. Example Postdoc",
-          "role": "Postdoctoral Fellow",
-          "photo": "",
-          "email": "",
-          "details": ["Ph.D., Field, University, YEAR", "B.S., Field, University, YEAR"]
-        }
-      ]
+      "people": []
     },
     {
       "name": "Graduate Research Assistants",
       "people": [
         {
-          "name": "Example GRA",
+          "name": "ADD NAME",
           "role": "Ph.D. Student · Graduate Research Assistant",
           "photo": "",
-          "focus": "Thesis topic in one line.",
+          "focus": "Research topic in one line.",
           "details": ["B.S., Field, University, YEAR"]
         }
       ]
@@ -51,22 +44,18 @@
       "name": "Graduate Teaching Assistants",
       "people": [
         {
-          "name": "Example GTA",
-          "role": "M.S. Student · Graduate Teaching Assistant",
+          "name": "ADD NAME",
+          "role": "Graduate Teaching Assistant",
           "photo": "",
-          "details": ["TA for COURSE 0000, Term YEAR"]
+          "details": ["TA for BC 2632 - Construction Materials and Methods, Spring 2026"]
         }
       ]
     },
     {
       "name": "Undergraduate Researchers",
-      "people": [
-        { "name": "Example Undergraduate", "role": "Undergraduate Researcher", "photo": "", "details": ["B.S. Field, expected YEAR"] }
-      ]
+      "people": []
     }
   ],
   "alumni_title": "Alumni",
-  "alumni": [
-    { "name": "Example Alum", "role": "Ph.D. Student", "years": "20XX–20XX", "now": "Position, Organisation" }
-  ]
+  "alumni": []
 }

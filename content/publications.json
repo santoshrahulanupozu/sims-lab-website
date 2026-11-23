@@ -1,33 +1,42 @@
 {
   "title": "Publications",
-  "intro": "Peer-reviewed journal articles, newest first. * denotes a student or postdoc from the group.",
+  "intro": [
+    "Selected peer-reviewed work from the lab's time at Georgia Tech.",
+    "For Dr. Fanijo's complete publication record, including work prior to Georgia Tech, see his [Google Scholar profile](GOOGLE_SCHOLAR_URL)."
+  ],
   "profile_links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/" },
-    { "label": "ORCID", "url": "https://orcid.org/" },
-    { "label": "ResearchGate", "url": "https://www.researchgate.net/" }
+    { "label": "Google Scholar", "url": "GOOGLE_SCHOLAR_URL" },
+    { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" }
   ],
   "items": [
     {
-      "year": 2026,
-      "authors": "Student, A.*, Postdoc, B.*, and **PROFESSOR NAME**",
-      "title": "Full title of the paper as published",
-      "venue": "Journal Name",
-      "volume": "12(3)",
-      "pages": "101-115",
-      "doi": "",
-      "url": "",
-      "badges": ["Journal cover"]
+      "year": 2025,
+      "authors": "T. O. Mohammed, D. Singh, and **E. O. Fanijo**",
+      "title": "Calcium carbide residue as a supplementary precursor in geopolymer binders",
+      "venue": "Frontiers in Materials",
+      "doi": "10.3389/fmats.2025.1718575"
     },
     {
       "year": 2025,
-      "authors": "Student, C.* and **PROFESSOR NAME**",
-      "title": "Another paper title",
-      "venue": "Journal Name",
-      "volume": "",
-      "pages": "",
-      "doi": "",
-      "url": "",
-      "badges": []
+      "authors": "**E. O. Fanijo**, J. Liu, and T. O. Mohammed",
+      "title": "Transportation Infrastructure Health Monitoring",
+      "venue": "IntechOpen",
+      "doi": "10.5772/intechopen.1012341"
+    },
+    {
+      "year": 2025,
+      "authors": "J. Liu, F. Liu, Z. Wang, S. Yang, **E. O. Fanijo**, and L. Wang",
+      "title": "Transitioning from lab-based to AI-assisted balanced mix design: a comprehensive overview of research, development, and future perspectives",
+      "venue": "Transportation Research Record",
+      "pages": "03611981251322465",
+      "doi": "10.1177/03611981251322465"
+    },
+    {
+      "year": 2025,
+      "authors": "T. Tran, R. Cook, O. Ipindola, **E. O. Fanijo**, A. Newman, P. E. Stutzman, and A. S. Brand",
+      "title": "Measuring mineralized carbon in carbonate minerals and cementitious materials by an acid digestion-titration method",
+      "venue": "Cement and Concrete Research",
+      "doi": "10.1016/j.cemconres.2025.107829"
     }
   ]
 }
