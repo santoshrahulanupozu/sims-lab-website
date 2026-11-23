@@ -49,6 +49,18 @@ To build without serving, just `python build.py`.
 3. Push any change. The workflow in `.github/workflows/deploy.yml` builds the
    site and publishes it; the URL appears under Settings → Pages.
 
+### Moving the repository to another account later
+
+The site can live in a student's account first and be handed over afterwards.
+On github.com go to **Settings → General → Transfer ownership** and enter the
+professor's username. The full history, the content files and the Actions
+workflow move with it; the old URL redirects to the new one.
+
+Two things to redo after a transfer: switch **Settings → Pages → Source** back
+to **GitHub Actions** in the new account, and note that the published address
+changes from `https://OLD-USER.github.io/REPO/` to
+`https://NEW-USER.github.io/REPO/` unless a custom domain is used.
+
 ### Using a custom domain
 
 Create a file named `CNAME` in this folder containing only the domain, e.g.
