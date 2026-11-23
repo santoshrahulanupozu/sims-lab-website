@@ -26,9 +26,11 @@ the site automatically on every push.
 Photos and figures go in `assets/img/`. Refer to them from JSON as
 `assets/img/filename.jpg`.
 
-To drop a page out of the navigation without deleting it, add its filename to
-`hidden_pages` in `content/site.json` (the Equipment page is hidden this way
-until there is content for it).
+To take a page off the site, add its filename to `hidden_pages` in
+`content/site.json`. It then disappears from the navigation and is not
+published at all, so no stale URL stays reachable — but its content file is
+kept, so deleting the name from `hidden_pages` brings the page straight back.
+The Equipment and Join us pages are switched off this way.
 
 In text fields you can use a small amount of Markdown: `**bold**`, `*italic*`
 and `[link text](https://example.com)`.

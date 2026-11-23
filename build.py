@@ -532,7 +532,14 @@ def build() -> None:
         for l in site.get("footer_links", [])
     )
 
+    hidden = site.get("hidden_pages", [])
     for filename, label, renderer in PAGES:
+        # A hidden page is left out of the navigation and not published at
+        # all, so no stale URL stays reachable. Its content file is kept, so
+        # removing the name from hidden_pages brings the page straight back.
+        if filename in hidden:
+            print(f"  skipped {filename} (listed in hidden_pages)")
+            continue
         body = renderer(site)
         title = (
             site.get("lab_name", "Lab")

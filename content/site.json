@@ -5,11 +5,26 @@
   "description": "The Sustainable Infrastructure Materials (SIMs) Lab at Georgia Tech, directed by Dr. Ebenezer Fanijo, studies low-carbon cement alternatives, concrete durability and the life-cycle performance of sustainable construction materials.",
   "accent_color": "#003057",
   "copyright_year": 2026,
-  "hidden_pages": ["equipment.html"],
+  "hidden_pages": [
+    "equipment.html",
+    "join.html"
+  ],
   "footer_links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en" },
-    { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" },
-    { "label": "School of Building Construction", "url": "https://bc.gatech.edu/" },
-    { "label": "Contact", "url": "contact.html" }
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en"
+    },
+    {
+      "label": "Georgia Tech profile",
+      "url": "https://bc.gatech.edu/people/ebenezer-fanijo"
+    },
+    {
+      "label": "School of Building Construction",
+      "url": "https://bc.gatech.edu/"
+    },
+    {
+      "label": "Contact",
+      "url": "contact.html"
+    }
   ]
 }
