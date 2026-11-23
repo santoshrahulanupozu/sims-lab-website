@@ -261,14 +261,16 @@ def render_members(site) -> str:
         out.append(section(group.get("name", ""), f'<div class="{cls}">{cards}</div>'))
     honors = data.get("honors", [])
     if honors:
+        # A plain bulleted list, matching the recognition list on the Teaching
+        # page, with the year in brackets after the award.
         rows = "".join(
-            f'<li><time>{e(h.get("year"))}</time><p>{rich(h.get("text"))}</p></li>'
+            "<li>" + rich(h.get("text")) + maybe(h.get("year"), " ({v})") + "</li>"
             for h in honors
         )
         out.append(
             section(
                 data.get("honors_title", "Honors and awards"),
-                f'<ul class="news-list honors">{rows}</ul>',
+                f'<ul class="awards">{rows}</ul>',
             )
         )
 
@@ -409,6 +411,17 @@ def render_teaching(site) -> str:
     data = load("teaching")
     out = [page_header(data.get("title", "Teaching"), data.get("intro"))]
 
+    # The philosophy sets up the courses, so it comes before them and is set
+    # in smaller type than the body text.
+    philosophy = paragraphs(data.get("philosophy"))
+    if philosophy:
+        out.append(
+            section(
+                data.get("philosophy_title", ""),
+                f'<div class="philosophy">{philosophy}</div>',
+            )
+        )
+
     for term in data.get("terms", []):
         cards = "".join(_course_card(c) for c in term.get("courses", []))
         if cards:
@@ -418,8 +431,6 @@ def render_teaching(site) -> str:
     flat = "".join(_course_card(c) for c in data.get("courses", []))
     if flat:
         out.append(f'<section class="section"><div class="grid cols-2">{flat}</div></section>')
-
-    out.append(section(data.get("philosophy_title", ""), paragraphs(data.get("philosophy"))))
 
     gallery = data.get("gallery", [])
     if gallery:

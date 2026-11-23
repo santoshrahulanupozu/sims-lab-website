@@ -33,6 +33,19 @@
             "Goal: move beyond simply knowing sustainability certifications and critically evaluate how buildings achieve better environmental, economic and human performance.",
             "Signature project: a hands-on net-zero building design reviewed by LEED-accredited industry professionals."
           ]
+        },
+        {
+          "code": "BC 6002",
+          "name": "Issues in Sustainable Construction",
+          "image": "assets/img/course-issues-sustainable.webp",
+          "tagline": "How do we design and construct buildings that use less energy, less water, fewer resources, and still perform better?",
+          "description": [
+            "The graduate counterpart to Green Construction. The course explores the strategies, technologies, materials and rating systems shaping the future of high-performance and sustainable buildings.",
+            "Across the semester students connect classroom concepts with real-world construction practice through case studies, industry perspectives, hands-on activities and project-based learning, supported by site visits and guest speakers."
+          ],
+          "points": [
+            "Goal: move beyond simply knowing sustainability certifications and critically evaluate how buildings achieve better environmental, economic and human performance."
+          ]
         }
       ]
     },
