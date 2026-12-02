@@ -65,9 +65,17 @@
           "photo": "",
           "email": "",
           "interests": [
-            "ADD RESEARCH INTERESTS"
+            "Durability of concrete materials",
+            "Non-destructive testing",
+            "Alternative cementitious material processing",
+            "Cement chemistry",
+            "Life-cycle assessment",
+            "Techno-economic analysis"
           ],
-          "details": [],
+          "details": [
+            "M.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh",
+            "B.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh"
+          ],
           "links": []
         },
         {

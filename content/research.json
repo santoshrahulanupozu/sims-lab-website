@@ -77,6 +77,13 @@
       "caption": ""
     }
   ],
-  "funding_title": "Funding",
-  "funding": []
+  "funding_title": "Funded projects",
+  "funding": [
+    {
+      "title": "Sustainable and durable cementitious materials for transportation infrastructure",
+      "sponsor": "Georgia Department of Transportation (GDOT)",
+      "years": "",
+      "role": "Nondestructive assessment of concrete durability using surface electrical resistivity, with particular emphasis on the chloride migration resistance of limestone calcined clay cement (LC3) concrete. The work also explores alternative clay activation techniques for producing low-energy supplementary cementitious materials, using techno-economic analysis and life-cycle assessment to weigh their economic feasibility against their environmental impact."
+    }
+  ]
 }
