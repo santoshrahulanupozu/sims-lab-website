@@ -278,9 +278,20 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   padding-left: 0; list-style: none; text-align: center;
 }
 .grid.members.portrait .member-links { justify-content: center; }
+.grid.members.portrait .member-interests { justify-content: center; }
 .member h3 { margin: 0; }
 .member-role { margin: .25rem 0 0; color: var(--accent); font-weight: 600; font-size: .95rem; }
 .member-focus { margin: .4rem 0 0; font-size: .95rem; color: var(--ink-soft); }
+/* Research interests read as a list of topics rather than a sentence. */
+.member-interests {
+  margin: .6rem 0 0; padding: 0; list-style: none;
+  display: flex; flex-wrap: wrap; gap: .4rem;
+}
+.member-interests li {
+  font-size: .82rem; line-height: 1.3; color: var(--ink-soft);
+  background: var(--bg-soft); border: 1px solid var(--rule);
+  border-radius: 999px; padding: .22rem .7rem;
+}
 .member-email { margin: .4rem 0 0; font-size: .9rem; word-break: break-word; }
 .member-details { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
 .member-details li { margin-bottom: .2rem; }

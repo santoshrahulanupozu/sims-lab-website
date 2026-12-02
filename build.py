@@ -233,6 +233,16 @@ def _member_card(m) -> str:
         if m.get("email")
         else ""
     )
+    # Research interests are listed as separate items rather than written out
+    # as a sentence. A person with a "focus" paragraph instead still renders,
+    # in the same slot, so the rows stay in step across a row of cards.
+    interests = m.get("interests", [])
+    if interests:
+        topics = '<ul class="member-interests">' + "".join(
+            f"<li>{rich(i)}</li>" for i in interests
+        ) + "</ul>"
+    else:
+        topics = f'<p class="member-focus">{rich(m.get("focus", ""))}</p>'
     # As with the course cards, every slot is emitted even when it is empty,
     # so that names, roles and contact details line up across a row of people.
     return f"""
@@ -241,7 +251,7 @@ def _member_card(m) -> str:
   <div class="member-body">
     <h3>{e(m.get('name'))}</h3>
     <p class="member-role">{e(m.get('role'))}</p>
-    <p class="member-focus">{rich(m.get('focus', ''))}</p>
+    {topics}
     {email or '<p class="member-email"></p>'}
     <ul class="member-details">{details}</ul>
     <p class="member-links">{links}</p>

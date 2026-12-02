@@ -14,7 +14,7 @@ the site automatically on every push.
 | --- | --- |
 | Lab name, institution, accent colour, footer links | `content/site.json` |
 | Front page: hero, intro, highlights, statistics | `content/home.json` |
-| People, grouped by role, plus the alumni table | `content/members.json` |
+| People, grouped by role, their research interests, plus the alumni table | `content/members.json` |
 | Research areas and funding | `content/research.json` |
 | Instruments and facilities | `content/equipment.json` |
 | Publication list | `content/publications.json` |
