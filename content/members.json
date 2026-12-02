@@ -47,7 +47,7 @@
       "people": [
         {
           "name": "Taofiq O. Mohammed",
-          "role": "Ph.D. Student · Graduate Research Assistant",
+          "role": "Ph.D. Student",
           "photo": "",
           "email": "",
           "interests": [
@@ -61,7 +61,7 @@
         },
         {
           "name": "Harun Mohammad Zunaied Bin",
-          "role": "Ph.D. Student · Graduate Research Assistant",
+          "role": "Ph.D. Student",
           "photo": "",
           "email": "",
           "interests": [
@@ -80,12 +80,14 @@
         },
         {
           "name": "Santosh Rahul Anupozu",
-          "role": "M.S. Student · Graduate Research Assistant",
+          "role": "M.S. Student",
           "photo": "assets/img/anupozu.webp",
           "email": "",
           "interests": [
             "Sustainable architecture",
             "High-performance buildings",
+            "Circularity in construction",
+            "Concrete waste reuse",
             "Vernacular and low-carbon materials",
             "Building envelope and thermal performance",
             "Embodied carbon of construction assemblies"
