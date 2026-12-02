@@ -112,6 +112,28 @@ def img(src, alt, cls="", fallback_initials="") -> str:
 # page renderers
 # --------------------------------------------------------------------------
 
+def _tile(h, i) -> str:
+    """A research tile: a photograph with the topic written over it.
+
+    The whole tile is one link, and the fixed shape means a row of them
+    lines up whatever the length of the text.
+    """
+    url = h.get("url", "")
+    tag = "a" if url else "div"
+    href = maybe(url, ' href="{v}"')
+    return (
+        f'<{tag} class="tile"{href}>'
+        + maybe(h.get("image"), '<img class="tile-img" src="{v}" alt="" loading="lazy">')
+        + '<span class="tile-shade"></span>'
+        + '<span class="tile-body">'
+        + f'<span class="tile-num">{i:02d}</span>'
+        + f'<span class="tile-title">{e(h.get("title"))}</span>'
+        + f'<span class="tile-text">{rich(h.get("text"))}</span>'
+        + (maybe(url, '<span class="tile-more">Learn more</span>'))
+        + f"</span></{tag}>"
+    )
+
+
 def render_home(site) -> str:
     home = load("home")
     news = load("news").get("items", [])
@@ -124,10 +146,13 @@ def render_home(site) -> str:
         f'{e(b.get("label"))}</a>'
         for i, b in enumerate(hero.get("buttons", []))
     )
+    # The backdrop is a real image element rather than a CSS background: a
+    # relative path then resolves against the page, which is what the
+    # content files are written against, and the browser can prioritise it.
     parts.append(
-        '<header class="hero"'
-        + maybe(bg, ' style="--hero-image:url({v})"')
-        + '><div class="hero-inner">'
+        '<header class="hero">'
+        + maybe(bg, '<img class="hero-bg" src="{v}" alt="" fetchpriority="high">')
+        + '<div class="hero-inner">'
         + maybe(hero.get("logo"), '<img class="hero-logo" src="{v}" alt="Georgia Tech">')
         + maybe(hero.get("eyebrow"), '<p class="hero-eyebrow">{v}</p>')
         + f'<h1 class="hero-title">{e(hero.get("title", site.get("lab_name", "")))}</h1>'
@@ -156,27 +181,26 @@ def render_home(site) -> str:
 
     highlights = home.get("highlights", [])
     if highlights:
-        cards = "".join(
-            f'<article class="card highlight"><span class="highlight-num">{i:02d}</span>'
-            f'<h3>{e(h.get("title"))}</h3><p>{rich(h.get("text"))}</p>'
-            + maybe(h.get("url"), '<a class="more" href="{v}">Learn more</a>')
-            + "</article>"
-            for i, h in enumerate(highlights, 1)
-        )
+        cards = "".join(_tile(h, i) for i, h in enumerate(highlights, 1))
         parts.append(
             section(
                 home.get("highlights_title", "Research at a glance"),
-                f'<div class="grid cols-3">{cards}</div>',
+                f'<div class="tiles">{cards}</div>',
             )
         )
 
     stats = home.get("stats", [])
     if stats:
-        items = "".join(
-            f'<div class="stat"><span class="stat-value">{e(s.get("value"))}</span>'
-            f'<span class="stat-label">{e(s.get("label"))}</span></div>'
-            for s in stats
-        )
+        # A plain number counts up when the band scrolls into view; anything
+        # else (a year, a range) is simply printed.
+        items = ""
+        for s in stats:
+            value = str(s.get("value", ""))
+            count = maybe(value, ' data-count="{v}"') if value.isdigit() else ""
+            items += (
+                f'<div class="stat"><span class="stat-value"{count}>{e(value)}</span>'
+                f'<span class="stat-label">{e(s.get("label"))}</span></div>'
+            )
         parts.append(f'<section class="section stats-band"><div class="stats">{items}</div></section>')
 
     # Full-width image band with a short pitch beside it.

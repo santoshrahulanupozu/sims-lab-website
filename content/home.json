@@ -10,7 +10,7 @@
         "url": "#about"
       }
     ],
-    "image": "assets/img/course-materials-methods.webp"
+    "image": "assets/img/hero-infrastructure.webp"
   },
   "about_title": "About the SIMs Lab",
   "about": [
@@ -29,36 +29,59 @@
   "highlights": [
     {
       "title": "Low-carbon cements and binders",
+      "image": "assets/img/area-binders.webp",
       "text": "Geopolymers, alkali-activated systems and supplementary cementitious materials that cut the carbon intensity of concrete.",
       "url": "research.html#low-carbon-binders"
     },
     {
       "title": "Concrete durability",
+      "image": "assets/img/area-durability.webp",
       "text": "Alkali-silica reaction, corrosion of reinforcement and the long-term performance of concrete and pavement systems.",
       "url": "research.html#durability"
     },
     {
       "title": "Characterization and sensing",
+      "image": "assets/img/area-characterization.webp",
       "text": "Advanced surface characterization, non-destructive evaluation and structural health monitoring of infrastructure.",
       "url": "research.html#characterization"
     },
     {
       "title": "Recycled and by-product materials",
+      "image": "assets/img/area-circular.webp",
       "text": "Recycled concrete aggregate, carbide residue and industrial by-products reused as engineered construction materials.",
       "url": "research.html#circular-materials"
     },
     {
       "title": "Life-cycle assessment",
+      "image": "assets/img/area-lca.webp",
       "text": "Quantifying the environmental cost of materials from extraction through service life to end of life.",
       "url": "research.html#lca"
     },
     {
       "title": "Data-driven materials design",
+      "image": "assets/img/area-data.webp",
       "text": "Computational modeling and machine learning applied to mix design, reactivity and performance prediction.",
       "url": "research.html#data-driven"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "value": "6",
+      "label": "Research areas"
+    },
+    {
+      "value": "4",
+      "label": "Journal papers in 2025"
+    },
+    {
+      "value": "3",
+      "label": "Graduate researchers"
+    },
+    {
+      "value": "4",
+      "label": "Courses taught"
+    }
+  ],
   "feature": {
     "title": "Learning by building",
     "body": [
