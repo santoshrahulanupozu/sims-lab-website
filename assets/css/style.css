@@ -164,6 +164,19 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: #fff; border: 1px solid var(--rule); border-radius: var(--radius);
   padding: 1.4rem; box-shadow: var(--shadow);
 }
+
+/* A card lifts slightly under the pointer, and a card with a photo gives it
+   a slow push in. Both are switched off under prefers-reduced-motion by the
+   blanket rule at the end of this file. */
+.card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--rule));
+  box-shadow: 0 14px 30px rgba(17, 21, 29, .12);
+}
+.course-photo img { transition: transform .5s ease; }
+.course:hover .course-photo img { transform: scale(1.04); }
+.more { transition: color .2s ease, gap .2s ease; }
 /* The highlight cards share grid rows too, so the headings, the text and
    the "Learn more" links line up across the row whatever their length. */
 .highlight {
@@ -248,6 +261,23 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 .grid.members .member-body { display: contents; }
 .grid.members .member-body > * { grid-column: 2; }
 .member-body { min-width: 0; }
+
+/* Portrait cards for a group of people: a round photo above centred text.
+   Seven shared rows this time, since the photo takes one of its own. */
+.grid.members.portrait { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid.members.portrait .member {
+  grid-row: span 7; grid-template-columns: minmax(0, 1fr);
+  text-align: center; padding: 1.8rem 1.4rem 1.6rem;
+}
+.grid.members.portrait .member-photo {
+  grid-column: 1; grid-row: 1; justify-self: center;
+  width: 136px; height: 136px; flex-basis: 136px; margin-bottom: .9rem;
+}
+.grid.members.portrait .member-body > * { grid-column: 1; }
+.grid.members.portrait .member-details {
+  padding-left: 0; list-style: none; text-align: center;
+}
+.grid.members.portrait .member-links { justify-content: center; }
 .member h3 { margin: 0; }
 .member-role { margin: .25rem 0 0; color: var(--accent); font-weight: 600; font-size: .95rem; }
 .member-focus { margin: .4rem 0 0; font-size: .95rem; color: var(--ink-soft); }
@@ -255,7 +285,8 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 .member-details { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
 .member-details li { margin-bottom: .2rem; }
 .member-links { margin: .6rem 0 0; display: flex; gap: .8rem; flex-wrap: wrap; font-size: .9rem; }
-.member-links:empty, .member-details:empty, .member-focus:empty, .member-email:empty { margin: 0; }
+/* Blank slots keep their margin, so a card missing an email or a degree
+   list still lines its remaining rows up with the cards beside it. */
 
 .table-wrap { overflow-x: auto; }
 .table { width: 100%; border-collapse: collapse; font-size: .95rem; }

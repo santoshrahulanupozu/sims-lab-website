@@ -38,28 +38,40 @@
       "name": "Graduate Research Assistants",
       "people": [
         {
-          "name": "ADD NAME",
+          "name": "Taofiq O. Mohammed",
           "role": "Ph.D. Student · Graduate Research Assistant",
           "photo": "",
-          "focus": "Research topic in one line.",
+          "email": "",
+          "focus": "Alkali-activated and geopolymer binders, with industrial by-products such as calcium carbide residue used as supplementary precursors to lower the clinker content of concrete.",
+          "details": [],
+          "links": []
+        },
+        {
+          "name": "Harun Mohammad Zunaied Bin",
+          "role": "Ph.D. Student · Graduate Research Assistant",
+          "photo": "",
+          "email": "",
+          "focus": "ADD RESEARCH FOCUS",
+          "details": [],
+          "links": []
+        },
+        {
+          "name": "Santosh Rahul Anupozu",
+          "role": "M.S. Student · Graduate Research Assistant",
+          "photo": "assets/img/anupozu.webp",
+          "email": "",
+          "focus": "Sustainable architecture and high-performance buildings, with an interest in vernacular and low-carbon materials, building envelope and thermal performance, and the embodied carbon of construction assemblies.",
           "details": [
-            "B.S., Field, University, YEAR"
-          ]
+            "M.S., Building Construction and Facility Management, Georgia Tech, in progress",
+            "B.Arch., School of Planning and Architecture, Vijayawada"
+          ],
+          "links": []
         }
       ]
     },
     {
       "name": "Graduate Teaching Assistants",
-      "people": [
-        {
-          "name": "ADD NAME",
-          "role": "Graduate Teaching Assistant",
-          "photo": "",
-          "details": [
-            "TA for BC 2632 - Construction Materials and Methods, Spring 2026"
-          ]
-        }
-      ]
+      "people": []
     },
     {
       "name": "Undergraduate Researchers",

@@ -257,9 +257,11 @@ def render_members(site) -> str:
         if not people:
             continue
         cards = "".join(_member_card(m) for m in people)
-        # A lone member (usually the PI) gets one wide card instead of a
-        # narrow column with two empty ones beside it.
-        cls = "grid members single" if len(people) == 1 else "grid members"
+        # A lone member (usually the PI) gets one wide card with the photo
+        # beside the text, instead of a narrow column with two empty ones
+        # next to it. A group of people gets portrait cards: a round photo
+        # above centred text, which reads better in a row.
+        cls = "grid members single" if len(people) == 1 else "grid members portrait"
         out.append(section(group.get("name", ""), f'<div class="{cls}">{cards}</div>'))
     honors = data.get("honors", [])
     if honors:
