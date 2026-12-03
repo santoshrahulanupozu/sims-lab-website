@@ -384,13 +384,12 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: var(--bg-soft); border: 1px solid var(--rule);
   border-radius: 999px; padding: .22rem .7rem;
 }
-/* A couple of sentences on what the person is working on now. Left aligned
-   even on the centred portrait cards, because a centred paragraph of this
-   length is hard to read. */
+/* A sentence or two on what the person is working on now. It follows the
+   alignment of the card it sits in, so nothing on a portrait card is set
+   differently from anything else. */
 .member-project {
   margin: .7rem 0 0; font-size: .9rem; line-height: 1.55; color: var(--ink-soft);
 }
-.grid.members.portrait .member-project { text-align: left; }
 .member-email { margin: .4rem 0 0; font-size: .9rem; word-break: break-word; }
 .member-details { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
 .member-details li { margin-bottom: .2rem; }

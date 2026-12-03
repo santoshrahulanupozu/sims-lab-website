@@ -51,19 +51,17 @@
           "photo": "assets/img/mohammed.webp",
           "email": "tmohammed8@gatech.edu",
           "interests": [
-            "Sustainable construction materials",
-            "Geopolymers and alkali-activated materials",
-            "Natural pozzolans and industrial by-product valorization",
-            "Materials characterization and microstructural analysis",
-            "Durability and long-term performance",
+            "Geopolymers and alkali-activated binders",
+            "Natural pozzolans and by-products",
+            "Microstructure and durability",
             "Life-cycle and techno-economic assessment"
           ],
           "details": [
-            "M.Eng., Civil Engineering, University of Ilorin, Nigeria",
-            "B.Eng., Civil Engineering, Federal University of Technology, Minna, Nigeria"
+            "M.Eng., Civil Engineering, University of Ilorin",
+            "B.Eng., Civil Engineering, Federal University of Technology, Minna"
           ],
           "links": [],
-          "project": "Developing and optimizing LC3-inspired geopolymer binders made from metakaolin, natural pozzolans and limestone powder. He characterizes the precursors, designs and tests the mixtures for strength and durability, and uses life-cycle and techno-economic assessment to judge whether they hold up outside the laboratory."
+          "project": "Developing LC3-inspired geopolymer binders from metakaolin, natural pozzolans and limestone powder, and testing whether they hold up on durability, cost and carbon."
         },
         {
           "name": "Harun Mohammad Zunaied Bin",
@@ -71,19 +69,17 @@
           "photo": "",
           "email": "mharun6@gatech.edu",
           "interests": [
-            "Durability of concrete materials",
+            "Concrete durability",
             "Non-destructive testing",
-            "Alternative cementitious material processing",
-            "Cement chemistry",
-            "Life-cycle assessment",
-            "Techno-economic analysis"
+            "Alternative cementitious materials",
+            "Life-cycle and techno-economic assessment"
           ],
           "details": [
-            "M.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh",
-            "B.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh"
+            "M.Sc. and B.Sc., Civil and Environmental Engineering",
+            "Islamic University of Technology, Bangladesh"
           ],
           "links": [],
-          "project": "Assessing concrete durability without breaking it, using surface electrical resistivity to measure how well LC3 concrete resists chloride migration. He is also testing lower-energy ways of activating clay, weighing each against its cost and its environmental footprint."
+          "project": "Measuring how well LC3 concrete resists chloride migration using surface electrical resistivity, and testing lower-energy ways of activating clay."
         },
         {
           "name": "Santosh Rahul Anupozu",
@@ -93,18 +89,15 @@
           "interests": [
             "Sustainable architecture",
             "High-performance buildings",
-            "Circularity in construction",
-            "Concrete waste reuse",
-            "Vernacular and low-carbon materials",
-            "Building envelope and thermal performance",
-            "Embodied carbon of construction assemblies"
+            "Circularity and concrete waste reuse",
+            "Embodied carbon and building envelopes"
           ],
           "details": [
             "M.S., Building Construction and Facility Management, Georgia Tech",
             "B.Arch., School of Planning and Architecture, Vijayawada"
           ],
           "links": [],
-          "project": "Looking at how construction waste can return to the building rather than the landfill, with a focus on reusing concrete waste in new assemblies. He pairs that with work on the building envelope, measuring embodied carbon and thermal performance to find where low-carbon and vernacular materials actually pay off."
+          "project": "Studying how concrete waste can return to new building assemblies, and what that does to embodied carbon and envelope performance."
         }
       ]
     },
