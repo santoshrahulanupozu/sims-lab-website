@@ -87,17 +87,17 @@
           "photo": "assets/img/anupozu.webp",
           "email": "sanupozu3@gatech.edu",
           "interests": [
-            "Sustainable architecture",
-            "High-performance buildings",
-            "Circularity and concrete waste reuse",
-            "Embodied carbon and building envelopes"
+            "Circularity in construction",
+            "Concrete waste reuse",
+            "Machine learning and statistical modelling",
+            "Sustainable construction materials"
           ],
           "details": [
             "M.S., Building Construction and Facility Management, Georgia Tech",
             "B.Arch., School of Planning and Architecture, Vijayawada"
           ],
           "links": [],
-          "project": "Studying how concrete waste can return to new building assemblies, and what that does to embodied carbon and envelope performance."
+          "project": "Using machine learning and statistical methods to work out where concrete waste can be reused in new construction, and how much sustainability that reuse actually buys."
         }
       ]
     },
