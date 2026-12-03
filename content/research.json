@@ -77,8 +77,14 @@
       "caption": ""
     }
   ],
-  "funding_title": "Funded projects",
+  "funding_title": "Ongoing projects",
   "funding": [
+    {
+      "title": "LC3-inspired geopolymer binders from metakaolin, natural pozzolans and limestone powder",
+      "sponsor": "",
+      "years": "",
+      "role": "Development, optimization and sustainability assessment of limestone calcined clay cement (LC3) inspired geopolymer binders. The work covers precursor characterization and variability, mixture design and optimization, engineering and durability performance, and microstructural analysis, with life-cycle assessment and techno-economic analysis carried through to judge whether the binders are practical at scale."
+    },
     {
       "title": "Sustainable and durable cementitious materials for transportation infrastructure",
       "sponsor": "Georgia Department of Transportation (GDOT)",

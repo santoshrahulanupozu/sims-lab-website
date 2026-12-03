@@ -352,12 +352,20 @@ def render_research(site) -> str:
         )
     funding = data.get("funding", [])
     if funding:
-        rows = "".join(
-            f'<li><strong>{e(f.get("title"))}</strong><span>{e(f.get("sponsor"))}'
-            f'{" &middot; " + e(f.get("years")) if f.get("years") else ""}</span>'
-            f'{f"<p>{rich(f.get("role"))}</p>" if f.get("role") else ""}</li>'
-            for f in funding
-        )
+        # A project without a sponsor or dates gets no byline line at all,
+        # rather than an empty one that opens a gap above the description.
+        def _row(f) -> str:
+            byline = " &middot; ".join(
+                e(f.get(k)) for k in ("sponsor", "years") if f.get(k)
+            )
+            return (
+                f'<li><strong>{e(f.get("title"))}</strong>'
+                + (f"<span>{byline}</span>" if byline else "")
+                + (f'<p>{rich(f.get("role", ""))}</p>' if f.get("role") else "")
+                + "</li>"
+            )
+
+        rows = "".join(_row(f) for f in funding)
         out.append(section(data.get("funding_title", "Funding"), f'<ul class="funding">{rows}</ul>'))
     return "".join(out)
 
