@@ -268,7 +268,8 @@ def _member_card(m) -> str:
     else:
         topics = f'<p class="member-focus">{rich(m.get("focus", ""))}</p>'
     # As with the course cards, every slot is emitted even when it is empty,
-    # so that names, roles and contact details line up across a row of people.
+    # so that names, roles, projects and contact details line up across a row
+    # of people.
     return f"""
 <article class="card member">
   {img(m.get('photo'), m.get('name', ''), cls='member-photo')}
@@ -276,6 +277,7 @@ def _member_card(m) -> str:
     <h3>{e(m.get('name'))}</h3>
     <p class="member-role">{e(m.get('role'))}</p>
     {topics}
+    <p class="member-project">{rich(m.get('project', ''))}</p>
     {email or '<p class="member-email"></p>'}
     <ul class="member-details">{details}</ul>
     <p class="member-links">{links}</p>

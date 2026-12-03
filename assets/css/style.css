@@ -341,11 +341,11 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   display: grid; place-items: center; font-family: var(--font-display);
   font-size: 1.6rem; color: #fff; background: var(--ink-faint);
 }
-/* The six slots of a member card sit on shared grid rows, so the names,
-   roles, addresses and degree lists line up across a row of people even
-   when some of them are blank. */
+/* The seven slots of a member card sit on shared grid rows, so the names,
+   roles, project notes, addresses and degree lists line up across a row of
+   people even when some of them are blank. */
 .grid.members .member {
-  display: grid; grid-row: span 6; grid-template-rows: subgrid;
+  display: grid; grid-row: span 7; grid-template-rows: subgrid;
   grid-template-columns: auto minmax(0, 1fr);
   column-gap: 1.1rem; row-gap: 0; align-content: start;
 }
@@ -355,10 +355,10 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
 .member-body { min-width: 0; }
 
 /* Portrait cards for a group of people: a round photo above centred text.
-   Seven shared rows this time, since the photo takes one of its own. */
+   Eight shared rows this time, since the photo takes one of its own. */
 .grid.members.portrait { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .grid.members.portrait .member {
-  grid-row: span 7; grid-template-columns: minmax(0, 1fr);
+  grid-row: span 8; grid-template-columns: minmax(0, 1fr);
   text-align: center; padding: 1.8rem 1.4rem 1.6rem;
 }
 .grid.members.portrait .member-photo {
@@ -384,6 +384,13 @@ h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: .3px; }
   background: var(--bg-soft); border: 1px solid var(--rule);
   border-radius: 999px; padding: .22rem .7rem;
 }
+/* A couple of sentences on what the person is working on now. Left aligned
+   even on the centred portrait cards, because a centred paragraph of this
+   length is hard to read. */
+.member-project {
+  margin: .7rem 0 0; font-size: .9rem; line-height: 1.55; color: var(--ink-soft);
+}
+.grid.members.portrait .member-project { text-align: left; }
 .member-email { margin: .4rem 0 0; font-size: .9rem; word-break: break-word; }
 .member-details { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .88rem; color: var(--ink-soft); }
 .member-details li { margin-bottom: .2rem; }

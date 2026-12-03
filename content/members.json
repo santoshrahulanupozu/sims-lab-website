@@ -48,8 +48,8 @@
         {
           "name": "Taofiq O. Mohammed",
           "role": "Ph.D. Student",
-          "photo": "",
-          "email": "",
+          "photo": "assets/img/mohammed.webp",
+          "email": "tmohammed8@gatech.edu",
           "interests": [
             "Sustainable construction materials",
             "Geopolymers and alkali-activated materials",
@@ -62,13 +62,14 @@
             "M.Eng., Civil Engineering, University of Ilorin, Nigeria",
             "B.Eng., Civil Engineering, Federal University of Technology, Minna, Nigeria"
           ],
-          "links": []
+          "links": [],
+          "project": "Developing and optimizing LC3-inspired geopolymer binders made from metakaolin, natural pozzolans and limestone powder. He characterizes the precursors, designs and tests the mixtures for strength and durability, and uses life-cycle and techno-economic assessment to judge whether they hold up outside the laboratory."
         },
         {
           "name": "Harun Mohammad Zunaied Bin",
           "role": "Ph.D. Student",
           "photo": "",
-          "email": "",
+          "email": "mharun6@gatech.edu",
           "interests": [
             "Durability of concrete materials",
             "Non-destructive testing",
@@ -81,13 +82,14 @@
             "M.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh",
             "B.Sc., Civil and Environmental Engineering, Islamic University of Technology, Bangladesh"
           ],
-          "links": []
+          "links": [],
+          "project": "Assessing concrete durability without breaking it, using surface electrical resistivity to measure how well LC3 concrete resists chloride migration. He is also testing lower-energy ways of activating clay, weighing each against its cost and its environmental footprint."
         },
         {
           "name": "Santosh Rahul Anupozu",
           "role": "M.S. Student",
           "photo": "assets/img/anupozu.webp",
-          "email": "",
+          "email": "sanupozu3@gatech.edu",
           "interests": [
             "Sustainable architecture",
             "High-performance buildings",
@@ -101,7 +103,8 @@
             "M.S., Building Construction and Facility Management, Georgia Tech",
             "B.Arch., School of Planning and Architecture, Vijayawada"
           ],
-          "links": []
+          "links": [],
+          "project": "Looking at how construction waste can return to the building rather than the landfill, with a focus on reusing concrete waste in new assemblies. He pairs that with work on the building envelope, measuring embodied carbon and thermal performance to find where low-carbon and vernacular materials actually pay off."
         }
       ]
     },
