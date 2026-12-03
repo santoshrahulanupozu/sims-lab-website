@@ -637,6 +637,15 @@ def build() -> None:
         page = (
             base.replace("{{title}}", e(title))
             .replace("{{description}}", e(site.get("description", "")))
+            # While "noindex" is set in site.json the pages ask search
+            # engines to skip them, so a preview is not found before the
+            # site is meant to be public. Remove the key to be listed.
+            .replace(
+                "{{noindex}}",
+                '\n<meta name="robots" content="noindex, nofollow">'
+                if site.get("noindex")
+                else "",
+            )
             .replace("{{site_name}}", e(site.get("lab_name", "")))
             .replace("{{short_name}}", e(site.get("short_name", site.get("lab_name", ""))))
             .replace("{{institution}}", e(site.get("institution", "")))
