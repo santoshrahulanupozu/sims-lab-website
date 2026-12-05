@@ -321,19 +321,19 @@ def render_research(site) -> str:
 
 
 def render_equipment(site) -> str:
+    """The instrument list: a heading and a line each, no cards."""
     data = load("equipment")
     out = [page_header(data.get("title", "Equipment"), data.get("intro"))]
-    cards = "".join(
-        f'<article class="card equipment">'
-        f'{img(item.get("image"), item.get("name", ""), cls="equipment-photo") if item.get("image") else ""}'
-        f'<div class="equipment-body"><h3>{e(item.get("name"))}</h3>'
-        f'<p>{rich(item.get("description"))}</p>'
+    items = "".join(
+        '<div class="course">'
+        + f'<h3>{e(item.get("name"))}</h3>'
         + maybe(item.get("model"), '<p class="muted">{v}</p>')
-        + "</div></article>"
+        + f'<p>{rich(item.get("description"))}</p>'
+        + "</div>"
         for item in data.get("items", [])
     )
-    if cards:
-        out.append(f'<section class="section"><div class="grid cols-2">{cards}</div></section>')
+    if items:
+        out.append(f'<section class="section"><div class="courses">{items}</div></section>')
     return "".join(out)
 
 
