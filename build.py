@@ -112,25 +112,14 @@ def img(src, alt, cls="", fallback_initials="") -> str:
 # page renderers
 # --------------------------------------------------------------------------
 
-def _tile(h, i) -> str:
-    """A research tile: a photograph with the topic written over it.
-
-    The whole tile is one link, and the fixed shape means a row of them
-    lines up whatever the length of the text.
-    """
-    url = h.get("url", "")
-    tag = "a" if url else "div"
-    href = maybe(url, ' href="{v}"')
+def _topic(h) -> str:
+    """One research topic on the home page: a heading and a line about it."""
     return (
-        f'<{tag} class="tile"{href}>'
-        + maybe(h.get("image"), '<img class="tile-img" src="{v}" alt="" loading="lazy">')
-        + '<span class="tile-shade"></span>'
-        + '<span class="tile-body">'
-        + f'<span class="tile-num">{i:02d}</span>'
-        + f'<span class="tile-title">{e(h.get("title"))}</span>'
-        + f'<span class="tile-text">{rich(h.get("text"))}</span>'
-        + (maybe(url, '<span class="tile-more">Learn more</span>'))
-        + f"</span></{tag}>"
+        '<div class="topic">'
+        + f'<h3>{e(h.get("title"))}</h3>'
+        + f'<p>{rich(h.get("text"))}</p>'
+        + maybe(h.get("url"), '<a class="more" href="{v}">Read more</a>')
+        + "</div>"
     )
 
 
@@ -181,41 +170,12 @@ def render_home(site) -> str:
 
     highlights = home.get("highlights", [])
     if highlights:
-        cards = "".join(_tile(h, i) for i, h in enumerate(highlights, 1))
+        topics = "".join(_topic(h) for h in highlights)
         parts.append(
             section(
                 home.get("highlights_title", "Research at a glance"),
-                f'<div class="tiles">{cards}</div>',
+                f'<div class="topics">{topics}</div>',
             )
-        )
-
-    stats = home.get("stats", [])
-    if stats:
-        # A plain number counts up when the band scrolls into view; anything
-        # else (a year, a range) is simply printed.
-        items = ""
-        for s in stats:
-            value = str(s.get("value", ""))
-            count = maybe(value, ' data-count="{v}"') if value.isdigit() else ""
-            items += (
-                f'<div class="stat"><span class="stat-value"{count}>{e(value)}</span>'
-                f'<span class="stat-label">{e(s.get("label"))}</span></div>'
-            )
-        parts.append(f'<section class="section stats-band"><div class="stats">{items}</div></section>')
-
-    # Full-width image band with a short pitch beside it.
-    feature = home.get("feature", {})
-    if feature.get("image"):
-        parts.append(
-            '<section class="feature-band"><div class="feature-inner">'
-            + f'<div class="feature-text"><h2>{e(feature.get("title"))}</h2>'
-            + paragraphs(feature.get("body"))
-            + maybe(feature.get("url"), '<a class="button" href="{v}">')
-            + e(feature.get("link_label", ""))
-            + ("</a>" if feature.get("url") else "")
-            + "</div>"
-            + f'<div class="feature-figure">{img(feature.get("image"), feature.get("title", ""))}</div>'
-            + "</div></section>"
         )
 
     if news:
@@ -247,6 +207,11 @@ def render_home(site) -> str:
 
 
 def _member_card(m) -> str:
+    """One person: the photograph on the left, everything else beside it.
+
+    Interests and degrees are plain bulleted lists rather than anything
+    styled, which is how the reference site sets them out.
+    """
     details = "".join(f"<li>{rich(d)}</li>" for d in m.get("details", []))
     links = "".join(
         f'<a href="{e(l.get("url"))}" rel="noopener">{e(l.get("label"))}</a>'
@@ -257,30 +222,25 @@ def _member_card(m) -> str:
         if m.get("email")
         else ""
     )
-    # Research interests are listed as separate items rather than written out
-    # as a sentence. A person with a "focus" paragraph instead still renders,
-    # in the same slot, so the rows stay in step across a row of cards.
     interests = m.get("interests", [])
     if interests:
         topics = '<ul class="member-interests">' + "".join(
             f"<li>{rich(i)}</li>" for i in interests
         ) + "</ul>"
     else:
-        topics = f'<p class="member-focus">{rich(m.get("focus", ""))}</p>'
-    # As with the course cards, every slot is emitted even when it is empty,
-    # so that names, roles, projects and contact details line up across a row
-    # of people.
+        topics = maybe(m.get("focus"), '<p class="member-focus">{v}</p>')
+    project = maybe(m.get("project"), '<p class="member-project">{v}</p>')
     return f"""
-<article class="card member">
+<article class="member">
   {img(m.get('photo'), m.get('name', ''), cls='member-photo')}
   <div class="member-body">
     <h3>{e(m.get('name'))}</h3>
     <p class="member-role">{e(m.get('role'))}</p>
+    {email}
+    {project}
     {topics}
-    <p class="member-project">{rich(m.get('project', ''))}</p>
-    {email or '<p class="member-email"></p>'}
     <ul class="member-details">{details}</ul>
-    <p class="member-links">{links}</p>
+    {f'<p class="member-links">{links}</p>' if links else ''}
   </div>
 </article>"""
 
@@ -293,12 +253,8 @@ def render_members(site) -> str:
         if not people:
             continue
         cards = "".join(_member_card(m) for m in people)
-        # A lone member (usually the PI) gets one wide card with the photo
-        # beside the text, instead of a narrow column with two empty ones
-        # next to it. A group of people gets portrait cards: a round photo
-        # above centred text, which reads better in a row.
-        cls = "grid members single" if len(people) == 1 else "grid members portrait"
-        out.append(section(group.get("name", ""), f'<div class="{cls}">{cards}</div>'))
+        # Everyone is listed the same way, one person to a row.
+        out.append(section(group.get("name", ""), f'<div class="members">{cards}</div>'))
     honors = data.get("honors", [])
     if honors:
         # A plain bulleted list, matching the recognition list on the Teaching
@@ -340,17 +296,9 @@ def render_research(site) -> str:
         bullets = "".join(f"<li>{rich(b)}</li>" for b in area.get("points", []))
         if bullets:
             body += f"<ul>{bullets}</ul>"
-        figure = ""
-        if area.get("image"):
-            figure = (
-                '<div class="research-figure">'
-                + img(area.get("image"), area.get("title", ""))
-                + maybe(area.get("caption"), '<p class="caption">{v}</p>')
-                + "</div>"
-            )
         out.append(
-            f'<section class="section research-area {"flip" if i % 2 else ""}" id="{e(area.get("id", f"area-{i+1}"))}">'
-            f'<div class="research-text"><h2>{e(area.get("title"))}</h2>{body}</div>{figure}</section>'
+            f'<section class="section research-area" id="{e(area.get("id", f"area-{i+1}"))}">'
+            f'<h2>{e(area.get("title"))}</h2>{body}</section>'
         )
     funding = data.get("funding", [])
     if funding:
@@ -438,30 +386,15 @@ def render_publications(site) -> str:
     return "".join(out)
 
 
-def _course_card(c) -> str:
-    """One course card.
-
-    Every card emits the same six slots in the same order, empty ones
-    included, so that the CSS can put each slot on a shared grid row and the
-    photos, headings, taglines and bullet lists line up across the row.
-    """
-    points = "".join(f"<li>{rich(p)}</li>" for p in c.get("points", []))
+def _course(c) -> str:
+    """One course: its number and title, the term, and a short description."""
+    term = maybe(c.get("term"), " ({v})")
     return (
-        '<article class="card course">'
-        + '<div class="course-photo">'
-        + maybe(c.get("image"), '<img src="{v}" alt="" loading="lazy">')
-        + "</div>"
-        + '<div class="course-meta">'
-        + maybe(c.get("term"), '<span class="term-tag">{v}</span>')
-        + f'<p class="course-code">{e(c.get("code"))}</p>'
-        + f'<h3>{e(c.get("name"))}</h3>'
-        + "</div>"
-        + f'<p class="course-tagline">{rich(c.get("tagline", ""))}</p>'
-        + f'<div class="course-text">{paragraphs(c.get("description"))}</div>'
-        + f'<ul class="course-points">{points}</ul>'
-        + '<div class="course-link">'
+        '<div class="course">'
+        + f'<h3>{e(c.get("code"))} {e(c.get("name"))}{term}</h3>'
+        + paragraphs(c.get("description"))
         + maybe(c.get("url"), '<a class="more" href="{v}">Course page</a>')
-        + "</div></article>"
+        + "</div>"
     )
 
 
@@ -481,41 +414,15 @@ def render_teaching(site) -> str:
         )
 
     for term in data.get("terms", []):
-        cards = "".join(_course_card(c) for c in term.get("courses", []))
-        if cards:
-            out.append(section(term.get("name", ""), f'<div class="grid cols-2">{cards}</div>'))
+        listing = "".join(_course(c) for c in term.get("courses", []))
+        if listing:
+            out.append(section(term.get("name", ""), f'<div class="courses">{listing}</div>'))
 
-    # Flat list, for when courses are not grouped by term. Each card carries
-    # its own term tag instead.
-    flat = "".join(_course_card(c) for c in data.get("courses", []))
+    # Flat list, for when courses are not grouped by term. Each heading
+    # carries its own term in brackets instead.
+    flat = "".join(_course(c) for c in data.get("courses", []))
     if flat:
-        out.append(
-            section(
-                data.get("courses_title", ""),
-                f'<div class="grid cols-4">{flat}</div>',
-            )
-        )
-
-    gallery = data.get("gallery", [])
-    if gallery:
-        figures = "".join(
-            '<figure class="shot">'
-            + img(g.get("image"), g.get("caption", ""))
-            + maybe(g.get("caption"), "<figcaption>{v}</figcaption>")
-            + "</figure>"
-            for g in gallery
-        )
-        out.append(
-            section(
-                data.get("gallery_title", "Teaching in action"),
-                f'<div class="gallery">{figures}</div>',
-            )
-        )
-
-    awards = data.get("awards", [])
-    if awards:
-        items = "".join(f"<li>{rich(a)}</li>" for a in awards)
-        out.append(section(data.get("awards_title", "Teaching awards"), f'<ul class="awards">{items}</ul>'))
+        out.append(section(data.get("courses_title", ""), f'<div class="courses">{flat}</div>'))
 
     return "".join(out)
 

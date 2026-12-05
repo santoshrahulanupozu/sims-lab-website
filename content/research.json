@@ -13,9 +13,7 @@
         "Reactivity and strength development of alternative precursors",
         "Mix design for alkali-activated and blended systems",
         "3D-printed cementitious systems"
-      ],
-      "image": "assets/img/area-binders.webp",
-      "caption": ""
+      ]
     },
     {
       "id": "durability",
@@ -27,9 +25,7 @@
         "Alkali-silica reaction: mechanisms and test methods",
         "Corrosion kinetics of steel reinforcement",
         "Highway pavement performance"
-      ],
-      "image": "assets/img/area-durability.webp",
-      "caption": ""
+      ]
     },
     {
       "id": "characterization",
@@ -42,9 +38,7 @@
         "Surface characterization and interferometry",
         "Non-destructive evaluation",
         "Infrastructure health monitoring"
-      ],
-      "image": "assets/img/area-characterization.webp",
-      "caption": ""
+      ]
     },
     {
       "id": "circular-materials",
@@ -52,9 +46,7 @@
       "body": [
         "Construction consumes enormous volumes of virgin material while generating waste streams that are themselves engineered products. The lab evaluates recycled concrete aggregate, industrial residues and other by-products as credible replacements in structural and pavement applications."
       ],
-      "points": [],
-      "image": "assets/img/area-circular.webp",
-      "caption": ""
+      "points": []
     },
     {
       "id": "lca",
@@ -62,9 +54,7 @@
       "body": [
         "A material is only as sustainable as its full life cycle. The group quantifies environmental impact from raw material extraction through construction, service life and end-of-life reuse, so that material choices can be compared on evidence rather than intuition."
       ],
-      "points": [],
-      "image": "assets/img/area-lca.webp",
-      "caption": ""
+      "points": []
     },
     {
       "id": "data-driven",
@@ -72,9 +62,7 @@
       "body": [
         "Experimental campaigns are slow and expensive. The lab uses computational modeling and machine learning to predict reactivity, durability and performance, narrowing the experimental search space and accelerating the design of new mixtures."
       ],
-      "points": [],
-      "image": "assets/img/area-data.webp",
-      "caption": ""
+      "points": []
     }
   ],
   "funding_title": "Ongoing projects",
