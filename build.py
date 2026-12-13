@@ -396,13 +396,15 @@ def render_publications(site) -> str:
     out = [page_header(data.get("title", "Publications"), data.get("intro"))]
     links = data.get("profile_links", [])
     if links:
+        # Inside a section, so the buttons line up with the content column
+        # instead of sitting against the left edge of the window.
         out.append(
-            '<p class="profile-links">'
+            '<section class="section"><p class="profile-links">'
             + "".join(
                 f'<a class="button ghost" href="{e(l.get("url"))}" rel="noopener">{e(l.get("label"))}</a>'
                 for l in links
             )
-            + "</p>"
+            + "</p></section>"
         )
 
     items = data.get("items", [])
