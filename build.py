@@ -320,20 +320,51 @@ def render_research(site) -> str:
     return "".join(out)
 
 
-def render_equipment(site) -> str:
-    """The instrument list: a heading and a line each, no cards."""
-    data = load("equipment")
-    out = [page_header(data.get("title", "Equipment"), data.get("intro"))]
-    items = "".join(
-        '<div class="course">'
-        + f'<h3>{e(item.get("name"))}</h3>'
+def _instrument(item) -> str:
+    """One instrument: the photograph beside its name and what it does."""
+    name = e(item.get("name"))
+    if item.get("url"):
+        name = f'<a href="{e(item["url"])}" rel="noopener">{name}</a>'
+    return (
+        '<article class="instrument">'
+        + (
+            img(item.get("image"), item.get("name", ""), cls="instrument-photo")
+            if item.get("image")
+            else ""
+        )
+        + '<div class="instrument-body">'
+        + f"<h3>{name}</h3>"
         + maybe(item.get("model"), '<p class="muted">{v}</p>')
         + f'<p>{rich(item.get("description"))}</p>'
-        + "</div>"
-        for item in data.get("items", [])
+        + "</div></article>"
     )
-    if items:
-        out.append(f'<section class="section"><div class="courses">{items}</div></section>')
+
+
+def render_equipment(site) -> str:
+    """The facilities the lab works in, and the instruments inside them."""
+    data = load("equipment")
+    out = [page_header(data.get("title", "Equipment"), data.get("intro"))]
+    for f in data.get("facilities", []):
+        name = e(f.get("name"))
+        if f.get("url"):
+            name = f'<a href="{e(f["url"])}" rel="noopener">{name}</a>'
+        body = [
+            f'<p class="facility-org">{e(f.get("org"))}</p>' if f.get("org") else "",
+            paragraphs(f.get("description")),
+        ]
+        items = f.get("items", [])
+        if items:
+            body.append(
+                '<div class="instruments">'
+                + "".join(_instrument(i) for i in items)
+                + "</div>"
+            )
+        out.append(
+            '<section class="section facility">'
+            + f"<h2>{name}</h2>"
+            + "".join(body)
+            + "</section>"
+        )
     return "".join(out)
 
 

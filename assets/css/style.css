@@ -163,6 +163,19 @@ p { margin: 0 0 1rem; }
 }
 .philosophy { color: var(--ink-soft); }
 
+/* ------------------------------------------- facilities and instruments */
+
+.facility-org { color: var(--ink-faint); font-size: .92rem; margin: -.6rem 0 .9rem; }
+.instruments { margin-top: 1.8rem; }
+.instruments > * + * {
+  margin-top: 1.8rem; padding-top: 1.8rem; border-top: 1px solid var(--rule);
+}
+.instrument { display: flex; gap: 1.6rem; align-items: flex-start; }
+.instrument-photo { width: 260px; flex: 0 0 260px; background: var(--bg-soft); }
+.instrument-body { min-width: 0; }
+.instrument-body .muted { margin: 0 0 .5rem; }
+.instrument-body p:last-child { margin: 0; }
+
 /* --------------------------------------------------------------- members */
 
 .members > * + * { margin-top: 2.2rem; padding-top: 2.2rem; border-top: 1px solid var(--rule); }
@@ -271,7 +284,8 @@ p { margin: 0 0 1rem; }
   }
   .nav-links.open { display: flex; }
   .topbar-inner { flex-wrap: wrap; }
-  .member { flex-direction: column; }
+  .member, .instrument { flex-direction: column; }
+  .instrument-photo { width: 100%; flex: none; }
   .about-split { grid-template-columns: 1fr; }
   .hero { min-height: 44vh; padding: 3.5rem 1.25rem; }
 }

@@ -1,42 +1,175 @@
 {
   "title": "Publications",
   "intro": [
-    "Selected peer-reviewed work from the lab's time at Georgia Tech.",
-    "For Dr. Fanijo's complete publication record, including work prior to Georgia Tech, see his [Google Scholar profile](https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en)."
+    "Peer-reviewed journal articles and book chapters.",
+    "For the complete record see Dr. Fanijo's [Google Scholar profile](https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en)."
   ],
   "profile_links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en" },
-    { "label": "Georgia Tech profile", "url": "https://bc.gatech.edu/people/ebenezer-fanijo" }
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en"
+    },
+    {
+      "label": "Georgia Tech profile",
+      "url": "https://bc.gatech.edu/people/ebenezer-fanijo"
+    }
   ],
   "items": [
     {
+      "year": 2026,
+      "authors": "T. O. Mohammed, V. M. Thomas, and **E. O. Fanijo**",
+      "title": "Multi-response design and sustainability optimization of hybrid geopolymer binders for construction applications",
+      "venue": "Hybrid Advances",
+      "pages": "100776",
+      "doi": "10.1016/j.hybadv.2026.100776"
+    },
+    {
+      "year": 2026,
+      "authors": "M. Z. B. Harun, T. O. Mohammed, and **E. O. Fanijo**",
+      "title": "Comparative durability performance of conventional and next-generation SCM-modified concrete: chloride transport, carbonation, corrosion, ASR, and thermal properties",
+      "venue": "Hybrid Advances",
+      "pages": "100748",
+      "doi": "10.1016/j.hybadv.2026.100748"
+    },
+    {
+      "year": 2026,
+      "authors": "T. O. Mohammed and **E. O. Fanijo**",
+      "title": "Linking early-stage dissolution kinetics to long-term network reorganization in metakaolin-based geopolymers",
+      "venue": "Cleaner Materials",
+      "pages": "100411",
+      "doi": "10.1016/j.clema.2026.100411"
+    },
+    {
+      "year": 2026,
+      "authors": "M. Z. B. Harun, **E. O. Fanijo**, M. D. H. Riad, T. M. Khan, and A. S. M. Zisan",
+      "title": "Functional performance and comparative sustainability assessment of cementitious composites using supplementary cementitious materials (SCMs)",
+      "venue": "Advances in Civil Engineering",
+      "volume": "2026(1)",
+      "pages": "6937721",
+      "doi": "10.1155/adce/6937721"
+    },
+    {
+      "year": 2026,
+      "authors": "J. Liu, C. Cheng, Z. Wang, S. Yang, **E. O. Fanijo**, and L. Wang",
+      "title": "International roughness index prediction based on Research Institute of Highway Ministry of Transport track data using multiple relation graphs and temporal graph attention network",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "volume": "164",
+      "pages": "113145",
+      "doi": "10.1016/j.engappai.2025.113145"
+    },
+    {
       "year": 2025,
       "authors": "T. O. Mohammed, D. Singh, and **E. O. Fanijo**",
-      "title": "Calcium carbide residue as a supplementary precursor in geopolymer binders",
+      "title": "Calcium carbide residue as a supplementary precursor in slag-based geopolymer",
       "venue": "Frontiers in Materials",
+      "volume": "12",
+      "pages": "1718575",
       "doi": "10.3389/fmats.2025.1718575"
     },
     {
       "year": 2025,
-      "authors": "**E. O. Fanijo**, J. Liu, and T. O. Mohammed",
-      "title": "Transportation Infrastructure Health Monitoring",
-      "venue": "IntechOpen",
-      "doi": "10.5772/intechopen.1012341"
+      "authors": "T. O. Mohammed, A. U. Haq, M. Z. B. Harun, and **E. O. Fanijo**",
+      "title": "Recent advances in fly ash- and slag-based geopolymer cements",
+      "venue": "Sustainability",
+      "volume": "17(24)",
+      "pages": "1-44",
+      "doi": "10.3390/su172411167"
+    },
+    {
+      "year": 2025,
+      "authors": "D. Singh, O. Ogunseiju, and **E. O. Fanijo**",
+      "title": "A sustainable future: leveraging IPD and BIM for green construction success",
+      "venue": "Clean Technologies and Recycling",
+      "volume": "5(2)",
+      "pages": "143-160",
+      "doi": "10.3934/ctr.2025008"
+    },
+    {
+      "year": 2025,
+      "authors": "T. O. Mohammed, M. Z. B. Harun, J. Liu, and **E. O. Fanijo**",
+      "title": "Effect of oil palm broom fiber on the mechanical properties of rice husk ash-blended concrete",
+      "venue": "Recent Progress in Materials",
+      "volume": "7(3)",
+      "pages": "1-15",
+      "doi": "10.21926/rpm.2503013"
     },
     {
       "year": 2025,
       "authors": "J. Liu, F. Liu, Z. Wang, S. Yang, **E. O. Fanijo**, and L. Wang",
-      "title": "Transitioning from lab-based to AI-assisted balanced mix design: a comprehensive overview of research, development, and future perspectives",
+      "title": "Transitioning from lab-based to AI-assisted balanced mix design: comprehensive overview of research, development, and future perspectives",
       "venue": "Transportation Research Record",
       "pages": "03611981251322465",
       "doi": "10.1177/03611981251322465"
     },
     {
       "year": 2025,
-      "authors": "T. Tran, R. Cook, O. Ipindola, **E. O. Fanijo**, A. Newman, P. E. Stutzman, and A. S. Brand",
+      "authors": "T. Q. Tran, R. Cook, O. Ipindola, **E. O. Fanijo**, A. Newman, P. E. Stutzman, and A. S. Brand",
       "title": "Measuring mineralized carbon in carbonate minerals and cementitious materials by an acid digestion-titration method",
       "venue": "Cement and Concrete Research",
+      "volume": "191",
+      "pages": "107829",
       "doi": "10.1016/j.cemconres.2025.107829"
+    },
+    {
+      "year": 2025,
+      "authors": "**E. O. Fanijo**, J. Liu, and T. O. Mohammed",
+      "title": "Transportation infrastructure health monitoring",
+      "venue": "IntechOpen",
+      "doi": "10.5772/intechopen.1012341"
+    },
+    {
+      "year": 2023,
+      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, W. Cai, and A. S. Brand",
+      "title": "In situ quantitative topographic measurement and corrosion behaviour of low carbon steel in chloride solutions",
+      "venue": "Corrosion Engineering, Science and Technology",
+      "volume": "58(7)",
+      "pages": "599-613",
+      "doi": "10.1080/1478422X.2023.2242654"
+    },
+    {
+      "year": 2023,
+      "authors": "**E. O. Fanijo**, E. Kassem, M. Mohamed, and M. Lowry",
+      "title": "Performance evaluation of green pavement markings for bicycle infrastructure",
+      "venue": "Journal of Transportation Engineering, Part B: Pavements",
+      "volume": "149(1)",
+      "pages": "04022071",
+      "doi": "10.1061/JPEODX.PVENG-1136"
+    },
+    {
+      "year": 2023,
+      "authors": "J. Liu, F. Liu, Z. Wang, **E. O. Fanijo**, and L. Wang",
+      "title": "Involving prediction of dynamic modulus in asphalt mix design with machine learning and mechanical-empirical analysis",
+      "venue": "Construction and Building Materials",
+      "volume": "407",
+      "pages": "133610",
+      "doi": "10.1016/j.conbuildmat.2022.129162"
+    },
+    {
+      "year": 2023,
+      "authors": "**E. O. Fanijo**, J. T. Kolawole, A. J. Babafemi, and J. Liu",
+      "title": "A comprehensive review on the use of recycled concrete aggregate for pavement construction: properties, performance, and sustainability",
+      "venue": "Cleaner Materials",
+      "volume": "9",
+      "pages": "100199",
+      "doi": "10.1016/j.clema.2023.100199"
+    },
+    {
+      "year": 2023,
+      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, J. E. Guerrero, N. C. Hosking, J. Li, and A. S. Brand",
+      "title": "Effects of thermal history on the corrosion kinetics of rolled aluminum 6111 alloy",
+      "venue": "Materials Chemistry and Physics",
+      "volume": "303",
+      "pages": "127802",
+      "doi": "10.1016/j.matchemphys.2023.127802"
+    },
+    {
+      "year": 2022,
+      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, J. E. Guerrero, N. C. Hosking, W. Cai, F. M. Michel, and A. S. Brand",
+      "title": "Quantitative measurement of corrosion at the nanoscale by in situ spectral modulation interferometry",
+      "venue": "Materials Characterization",
+      "volume": "189",
+      "pages": "111992",
+      "doi": "10.1016/j.matchar.2022.111992"
     }
   ]
 }

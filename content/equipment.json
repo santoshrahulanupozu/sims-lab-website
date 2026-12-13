@@ -1,5 +1,87 @@
 {
   "title": "Equipment",
-  "intro": "The instruments and facilities the group works with. This list is being compiled and will be filled in shortly.",
-  "items": []
+  "intro": "The lab works in three Georgia Tech facilities: a fabrication shop in the College of Design, a large-scale structures laboratory in Civil and Environmental Engineering, and the campus materials characterization facility.",
+  "facilities": [
+    {
+      "name": "Digital Fabrication Laboratory (DFL)",
+      "org": "College of Design, Georgia Tech",
+      "url": "https://design.gatech.edu/dfl",
+      "description": "A 13,000 square foot high-bay shop at 676 Marietta Street for prototypes and mock-ups at anything from human to building scale. It holds large and small format machines for wood, metal, plastic and concrete, among them CNC routers, a waterjet, a hotwire foam cutter, two Kuka robotic cells, a vacuum former, a laser cutter and several 3D printers."
+    },
+    {
+      "name": "Structural Engineering and Materials Laboratory (SEML)",
+      "org": "School of Civil and Environmental Engineering, Georgia Tech",
+      "url": "https://seml.ce.gatech.edu/",
+      "description": "An 18,000 square foot laboratory for large-scale structural testing. More than 8,000 square feet of strong floor carry anchor points on a four-foot grid rated at 200 kips each, with an L-shaped reaction wall to 300 kips and two 30-ton bridge cranes over the main testing bay."
+    },
+    {
+      "name": "Materials Characterization Facility (MCF)",
+      "org": "Institute for Matter and Systems, Georgia Tech",
+      "url": "https://matter-systems.gatech.edu/mcf/materials-characterization-facility",
+      "description": "The main shared facility for materials analysis at Georgia Tech. The instruments the lab uses most are listed below.",
+      "items": [
+        {
+          "name": "Thermo iCAP RQ ICP-MS",
+          "model": "Thermo Scientific, iCAP RQ quadrupole",
+          "image": "assets/img/equipment/icap-rq.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/thermo-icap-icp-ms",
+          "description": "Quadrupole mass spectrometer for high-throughput elemental analysis. It measures elemental concentrations in dissolved aqueous samples and, through a coupled Teledyne Iridia laser ablation microsampling system, in solids and minerals as well."
+        },
+        {
+          "name": "Bruker Dimension ICON AFM",
+          "model": "Bruker, Dimension Icon",
+          "image": "assets/img/equipment/bruker-icon-afm.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/bruker-dimension-icon-afm",
+          "description": "Atomic force microscope taking samples up to 20 mm thick, with a 90 by 90 micron scan range and 13.5 microns of vertical travel. PeakForce TUNA and conductive AFM modes measure currents from femtoamps to microamps and locate electrical defects, while PeakForce QNM gives quantitative nanomechanical property imaging."
+        },
+        {
+          "name": "FEI Tecnai G2 F30 TEM",
+          "model": "FEI, Tecnai G2 F30 S-TWIN",
+          "image": "assets/img/equipment/tecnai-f30.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/fei-tecnai-g2-f30-tem",
+          "description": "A 300 kV transmission electron microscope with a field emission gun, working in TEM, energy-filtered TEM and scanning TEM modes. Its OneView camera records 4k video at 25 frames per second, or 300 frames per second over a 512 by 512 pixel area."
+        },
+        {
+          "name": "Hitachi HT-7700 TEM",
+          "model": "Hitachi, HT-7700",
+          "image": "assets/img/equipment/ht-7700.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/hitachi-ht-7700-tem",
+          "description": "Transmission electron microscope for nanomaterials, with separate high-contrast and high-resolution modes. It runs at 40 to 120 kV, resolves 0.204 nm at 100 kV and magnifies up to 600,000 times. Samples sit on standard 3.05 mm grids and must be under 100 nm thick."
+        },
+        {
+          "name": "Zeiss Ultra 60 FE-SEM",
+          "model": "Zeiss, Ultra 60",
+          "image": "assets/img/equipment/zeiss-ultra-60.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/zeiss-ultra-60-fe-sem",
+          "description": "Field emission scanning electron microscope with a Gemini column, resolving to 1.1 nm and operating down to 200 V. It takes samples up to 200 mm across through a loadlock and carries an Oxford 50 mm SDD EDX detector for elemental analysis."
+        },
+        {
+          "name": "Hitachi SU8230 FE-SEM",
+          "model": "Hitachi, SU8230",
+          "image": "assets/img/equipment/su8230.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/hitachi-su-8230-sem",
+          "description": "Cold field emission scanning electron microscope resolving 0.8 nm at 15 kV and 1.1 nm at 1 kV. Deceleration and selective energy filtering give fine contrast at low accelerating voltages, and an Oxford EDS detector provides elemental microanalysis."
+        },
+        {
+          "name": "Thermo Nicolet 6700 FTIR",
+          "model": "Thermo Scientific, Nicolet 6700",
+          "image": "assets/img/equipment/nicolet-6700.webp",
+          "url": "https://matter-systems.gatech.edu/mcf/tool/nicolet-6700-ftir-spectrometer",
+          "description": "Fourier transform infrared spectrometer. The spectrum of infrared light a sample absorbs and transmits fingerprints the chemical bonds it contains. The instrument is fitted with a single-bounce diamond attenuated total reflectance attachment."
+        },
+        {
+          "name": "Kratos Axis Ultra XPS",
+          "model": "Kratos Analytical, Axis Ultra",
+          "image": "",
+          "description": "X-ray photoelectron spectrometer. X-ray or UV photons eject electrons from the near-surface region of a sample held in vacuum; plotting the count of those photoelectrons against their energy gives the near-surface elemental and chemical composition."
+        },
+        {
+          "name": "Malvern PANalytical Alpha-1 XRD",
+          "model": "Malvern PANalytical, Alpha-1",
+          "image": "",
+          "description": "High-resolution X-ray diffractometer. A monochromated X-ray beam is directed at the sample and the diffracted signal is plotted against angle, which gives atomic spacing and atomic positions."
+        }
+      ]
+    }
+  ]
 }
