@@ -96,6 +96,21 @@
           ],
           "links": [],
           "project": "Bringing circularity to construction from cradle to grave, using machine learning and statistical methods to work out where concrete waste can re-enter new construction and what that saves."
+        },
+        {
+          "name": "Robert L. Barnes",
+          "role": "M.S. Student, Building Construction",
+          "photo": "assets/img/barnes.webp",
+          "email": "",
+          "interests": [
+            "Low-carbon cementitious materials",
+            "Preconstruction planning and decision-making"
+          ],
+          "details": [
+            "B.S., Political Science, United States Naval Academy"
+          ],
+          "links": [],
+          "project": "Preconstruction adoption of low-carbon cementitious materials. His thesis committee is Dr. Fanijo, Dr. Wen and Dr. Ashuri."
         }
       ]
     },
