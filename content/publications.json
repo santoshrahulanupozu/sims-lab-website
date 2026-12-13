@@ -1,8 +1,8 @@
 {
   "title": "Publications",
   "intro": [
-    "Peer-reviewed journal articles and book chapters.",
-    "For the complete record see Dr. Fanijo's [Google Scholar profile](https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en)."
+    "Peer-reviewed work from the lab's time at Georgia Tech.",
+    "For Dr. Fanijo's complete publication record, including work prior to Georgia Tech, see his [Google Scholar profile](https://scholar.google.com/citations?user=20inCRIAAAAJ&hl=en)."
   ],
   "profile_links": [
     {
@@ -116,60 +116,6 @@
       "title": "Transportation infrastructure health monitoring",
       "venue": "IntechOpen",
       "doi": "10.5772/intechopen.1012341"
-    },
-    {
-      "year": 2023,
-      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, W. Cai, and A. S. Brand",
-      "title": "In situ quantitative topographic measurement and corrosion behaviour of low carbon steel in chloride solutions",
-      "venue": "Corrosion Engineering, Science and Technology",
-      "volume": "58(7)",
-      "pages": "599-613",
-      "doi": "10.1080/1478422X.2023.2242654"
-    },
-    {
-      "year": 2023,
-      "authors": "**E. O. Fanijo**, E. Kassem, M. Mohamed, and M. Lowry",
-      "title": "Performance evaluation of green pavement markings for bicycle infrastructure",
-      "venue": "Journal of Transportation Engineering, Part B: Pavements",
-      "volume": "149(1)",
-      "pages": "04022071",
-      "doi": "10.1061/JPEODX.PVENG-1136"
-    },
-    {
-      "year": 2023,
-      "authors": "J. Liu, F. Liu, Z. Wang, **E. O. Fanijo**, and L. Wang",
-      "title": "Involving prediction of dynamic modulus in asphalt mix design with machine learning and mechanical-empirical analysis",
-      "venue": "Construction and Building Materials",
-      "volume": "407",
-      "pages": "133610",
-      "doi": "10.1016/j.conbuildmat.2022.129162"
-    },
-    {
-      "year": 2023,
-      "authors": "**E. O. Fanijo**, J. T. Kolawole, A. J. Babafemi, and J. Liu",
-      "title": "A comprehensive review on the use of recycled concrete aggregate for pavement construction: properties, performance, and sustainability",
-      "venue": "Cleaner Materials",
-      "volume": "9",
-      "pages": "100199",
-      "doi": "10.1016/j.clema.2023.100199"
-    },
-    {
-      "year": 2023,
-      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, J. E. Guerrero, N. C. Hosking, J. Li, and A. S. Brand",
-      "title": "Effects of thermal history on the corrosion kinetics of rolled aluminum 6111 alloy",
-      "venue": "Materials Chemistry and Physics",
-      "volume": "303",
-      "pages": "127802",
-      "doi": "10.1016/j.matchemphys.2023.127802"
-    },
-    {
-      "year": 2022,
-      "authors": "**E. O. Fanijo**, J. G. Thomas, Y. Zhu, J. E. Guerrero, N. C. Hosking, W. Cai, F. M. Michel, and A. S. Brand",
-      "title": "Quantitative measurement of corrosion at the nanoscale by in situ spectral modulation interferometry",
-      "venue": "Materials Characterization",
-      "volume": "189",
-      "pages": "111992",
-      "doi": "10.1016/j.matchar.2022.111992"
     }
   ]
 }
