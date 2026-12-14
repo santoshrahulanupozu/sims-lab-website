@@ -519,7 +519,7 @@ PAGES = [
     ("index.html", "Home", render_home),
     ("members.html", "Members", render_members),
     ("research.html", "Research", render_research),
-    ("equipment.html", "Equipment", render_equipment),
+    ("equipment.html", "Facilities", render_equipment),
     ("publications.html", "Publications", render_publications),
     ("teaching.html", "Teaching", render_teaching),
     ("news.html", "News", render_news),
