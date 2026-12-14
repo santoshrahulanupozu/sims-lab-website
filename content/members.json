@@ -81,6 +81,26 @@
           "project": "Measuring how well LC3 concrete resists chloride migration using surface electrical resistivity, and testing lower-energy ways of activating clay."
         },
         {
+          "name": "Catelyn Chamblee",
+          "role": "Ph.D. Student, Civil Engineering",
+          "photo": "assets/img/chamblee.webp",
+          "email": "cchamblee9@gatech.edu",
+          "interests": [
+            "Low-carbon cementitious materials",
+            "Alkali-activated materials",
+            "Rice husk ash as a silica source for activators",
+            "Techno-economic and life-cycle assessment"
+          ],
+          "details": [
+            "M.S., Civil Engineering, expected 2027",
+            "B.S., Environmental Engineering, Georgia Tech, 2023",
+            "Ph.D. minor through the Renewable Bioproducts Institute",
+            "Advised by Dr. Kimberly Kurtis, Infrastructure Materials Group"
+          ],
+          "links": [],
+          "project": "Using agricultural waste, chiefly rice husk ash, as a source of silica for sodium silicate activators, and weighing the resulting concrete on techno-economic and life-cycle terms."
+        },
+        {
           "name": "Santosh Rahul Anupozu",
           "role": "M.S. Student, Building Construction and Facility Management",
           "photo": "assets/img/anupozu.webp",
